@@ -1,0 +1,2058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Quick Commerce Field Manual — Country Delight Growth & Marketing Operating System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=JetBrains+Mono:wght@300;400;500;600&family=Inter+Tight:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0d0c0a;
+  --paper:#f4efe6;
+  --paper-2:#ebe4d4;
+  --paper-3:#e0d6c0;
+  --accent:#c8472b;        /* signature CD-ish red-orange */
+  --accent-2:#1d3a2f;      /* deep forest */
+  --accent-3:#d4a14a;      /* mustard */
+  --rule:rgba(13,12,10,0.18);
+  --soft:rgba(13,12,10,0.62);
+  --hl:#fff7c2;
+  --serif:'Fraunces',serif;
+  --sans:'Inter Tight',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.55;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(1200px 600px at 90% -100px, rgba(200,71,43,0.07), transparent 60%),
+    radial-gradient(900px 500px at -100px 600px, rgba(29,58,47,0.06), transparent 60%);
+}
+/* Subtle grain */
+body::before{
+  content:"";
+  position:fixed;inset:0;
+  pointer-events:none;
+  z-index:1;
+  opacity:0.35;
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* ---------- Layout ---------- */
+.shell{display:grid;grid-template-columns:280px 1fr;min-height:100vh;position:relative;z-index:2}
+@media(max-width:980px){.shell{grid-template-columns:1fr}}
+
+/* ---------- Sidebar ---------- */
+aside.nav{
+  border-right:1px solid var(--rule);
+  background:linear-gradient(180deg, #efe7d4 0%, #ebe2cc 100%);
+  padding:28px 22px 80px;
+  position:sticky;top:0;height:100vh;overflow-y:auto;
+}
+@media(max-width:980px){
+  aside.nav{position:relative;height:auto;border-right:none;border-bottom:1px solid var(--rule)}
+}
+.brand{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
+.brand .mark{
+  font-family:var(--serif);font-weight:900;font-size:34px;letter-spacing:-0.02em;line-height:1;
+  color:var(--accent);
+}
+.brand .sub{font-family:var(--mono);font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--soft)}
+.tag{
+  font-family:var(--serif);font-style:italic;font-size:13px;color:var(--soft);
+  margin:6px 0 22px;border-bottom:1px solid var(--rule);padding-bottom:18px;
+}
+.nav-group{margin-bottom:18px}
+.nav-group h4{
+  font-family:var(--mono);font-size:10px;letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--accent-2);margin-bottom:8px;font-weight:600;
+}
+.nav a{
+  display:block;text-decoration:none;color:var(--ink);
+  font-size:13.5px;padding:5px 8px;margin-left:-8px;border-radius:3px;
+  transition:all 0.15s ease;
+  border-left:2px solid transparent;
+}
+.nav a:hover{background:rgba(200,71,43,0.08);border-left-color:var(--accent);padding-left:12px}
+.nav a.active{background:var(--ink);color:var(--paper);border-left-color:var(--accent-3)}
+.nav .num{font-family:var(--mono);font-size:10px;color:var(--soft);margin-right:6px}
+.nav a.active .num{color:var(--accent-3)}
+
+/* ---------- Main ---------- */
+main{padding:0;overflow-x:hidden}
+.section{padding:90px 8vw 70px;max-width:1180px;margin:0 auto;border-bottom:1px solid var(--rule);position:relative}
+@media(max-width:680px){.section{padding:64px 6vw 54px}}
+
+.kicker{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--accent);font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:10px;
+}
+.kicker .dot{width:6px;height:6px;background:var(--accent);border-radius:50%}
+h1.display{
+  font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,96px);
+  line-height:0.96;letter-spacing:-0.035em;margin-bottom:24px;
+  font-variation-settings:"opsz" 144;
+}
+h1.display em{font-style:italic;font-weight:300;color:var(--accent)}
+h2.section-title{
+  font-family:var(--serif);font-weight:500;font-size:clamp(32px,4.6vw,56px);
+  line-height:1.02;letter-spacing:-0.025em;margin-bottom:18px;
+  font-variation-settings:"opsz" 90;
+}
+h2.section-title em{font-style:italic;font-weight:300;color:var(--accent-2)}
+h3{
+  font-family:var(--serif);font-weight:600;font-size:clamp(22px,2.4vw,30px);
+  letter-spacing:-0.015em;margin:36px 0 14px;line-height:1.15;
+}
+h4{
+  font-family:var(--sans);font-weight:700;font-size:14px;letter-spacing:0.04em;
+  text-transform:uppercase;margin:24px 0 10px;color:var(--accent-2);
+}
+p{margin-bottom:14px;max-width:72ch;font-size:15.5px}
+p.lede{font-size:19px;font-family:var(--serif);font-weight:300;line-height:1.5;margin-bottom:32px;color:var(--ink);max-width:62ch;font-style:italic}
+.hl{background:linear-gradient(transparent 60%, var(--hl) 60%);padding:0 2px}
+strong{font-weight:700}
+em{font-style:italic}
+ul,ol{margin:0 0 18px 22px}
+li{margin-bottom:6px;font-size:15px;max-width:68ch}
+li::marker{color:var(--accent)}
+code{font-family:var(--mono);font-size:13px;background:rgba(13,12,10,0.06);padding:1px 5px;border-radius:3px}
+
+a.linkout{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);font-weight:500}
+
+/* ---------- Hero ---------- */
+.hero{
+  padding:80px 8vw 60px;max-width:1280px;margin:0 auto;
+  border-bottom:1px solid var(--rule);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-100px;top:-100px;width:520px;height:520px;
+  background:radial-gradient(circle, rgba(200,71,43,0.09) 0%, transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:end}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr;gap:32px}}
+.hero-meta{
+  font-family:var(--mono);font-size:11px;letter-spacing:0.16em;text-transform:uppercase;
+  color:var(--soft);margin-bottom:26px;display:flex;gap:18px;flex-wrap:wrap;
+}
+.hero-meta span{display:flex;align-items:center;gap:6px}
+.hero-meta span::before{content:"●";color:var(--accent);font-size:8px}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+.stat{
+  border-top:2px solid var(--ink);padding:10px 0;
+}
+.stat .num{font-family:var(--serif);font-size:34px;font-weight:600;line-height:1;letter-spacing:-0.02em}
+.stat .lbl{font-family:var(--mono);font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--soft);margin-top:4px}
+.scroll-cta{
+  margin-top:50px;display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--mono);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink);
+  text-decoration:none;border:1.5px solid var(--ink);padding:12px 18px;border-radius:30px;
+  transition:all 0.2s ease;
+}
+.scroll-cta:hover{background:var(--ink);color:var(--paper)}
+
+/* ---------- TOC card ---------- */
+.toc-card{
+  background:var(--paper-2);border:1px solid var(--rule);padding:24px;
+  position:relative;
+}
+.toc-card::before{
+  content:"FIELD GUIDE";position:absolute;top:-9px;left:18px;background:var(--paper);
+  font-family:var(--mono);font-size:9px;letter-spacing:0.2em;color:var(--accent);padding:0 8px;font-weight:600;
+}
+.toc-card ol{margin:0;list-style:none}
+.toc-card li{
+  display:flex;justify-content:space-between;align-items:baseline;
+  padding:9px 0;border-bottom:1px dashed var(--rule);font-size:13.5px;
+}
+.toc-card li:last-child{border-bottom:none}
+.toc-card a{color:var(--ink);text-decoration:none;font-weight:500}
+.toc-card a:hover{color:var(--accent)}
+.toc-card .num{font-family:var(--mono);font-size:11px;color:var(--soft);margin-right:8px}
+
+/* ---------- Cards & callouts ---------- */
+.callout{
+  background:var(--ink);color:var(--paper);
+  padding:28px 32px;margin:28px 0;border-left:4px solid var(--accent-3);
+  font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.5;
+  position:relative;
+}
+.callout::before{content:"❝";position:absolute;left:-2px;top:-12px;font-size:48px;color:var(--accent);line-height:1}
+.callout cite{display:block;margin-top:12px;font-family:var(--mono);font-style:normal;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent-3)}
+
+.warn{
+  background:#fff8e6;border:1px solid #d4a14a;border-left:4px solid var(--accent-3);
+  padding:18px 22px;margin:22px 0;font-size:14.5px;
+}
+.warn::before{content:"⚠ ";font-weight:700;color:var(--accent)}
+
+.do-dont{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:22px 0}
+@media(max-width:680px){.do-dont{grid-template-columns:1fr}}
+.do,.dont{padding:18px 20px;border:1px solid var(--rule)}
+.do{background:rgba(29,58,47,0.06);border-left:4px solid var(--accent-2)}
+.dont{background:rgba(200,71,43,0.06);border-left:4px solid var(--accent)}
+.do h4,.dont h4{margin-top:0;color:var(--ink)}
+
+/* ---------- Definition cards ---------- */
+.defn{
+  background:var(--paper-2);padding:18px 22px;margin:18px 0;
+  border-left:3px solid var(--accent);
+}
+.defn .term{font-family:var(--serif);font-weight:700;font-size:18px;color:var(--accent-2);margin-bottom:4px}
+.defn p{margin-bottom:0;font-size:14.5px}
+
+/* ---------- Tables ---------- */
+.tbl-wrap{overflow-x:auto;margin:22px 0;border:1px solid var(--rule)}
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--paper)}
+thead{background:var(--ink);color:var(--paper)}
+th{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;
+  font-weight:600;padding:12px 14px;text-align:left;
+}
+td{padding:11px 14px;border-bottom:1px solid var(--rule);vertical-align:top}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:var(--paper-2)}
+td strong{color:var(--accent-2)}
+
+/* ---------- Platform card ---------- */
+.platform-tabs{
+  display:flex;gap:0;border-bottom:1.5px solid var(--ink);margin:30px 0 0;
+  flex-wrap:wrap;
+}
+.tab-btn{
+  font-family:var(--mono);font-size:11px;letter-spacing:0.16em;text-transform:uppercase;
+  background:none;border:none;padding:14px 18px;cursor:pointer;
+  border-bottom:3px solid transparent;margin-bottom:-1.5px;color:var(--soft);
+  font-weight:600;transition:all 0.2s ease;
+}
+.tab-btn:hover{color:var(--ink)}
+.tab-btn.active{color:var(--accent);border-bottom-color:var(--accent);background:var(--paper-2)}
+.tab-pane{display:none;padding:30px 0 10px}
+.tab-pane.active{display:block;animation:fade 0.3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+.platform-header{
+  display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;
+  padding-bottom:22px;border-bottom:2px solid var(--ink);margin-bottom:26px;
+}
+@media(max-width:680px){.platform-header{grid-template-columns:1fr}}
+.platform-header .name{font-family:var(--serif);font-size:54px;font-weight:600;letter-spacing:-0.025em;line-height:1}
+.platform-header .name em{color:var(--accent);font-style:italic}
+.platform-header .tag-line{font-family:var(--serif);font-style:italic;color:var(--soft);font-size:16px;margin-top:6px}
+.platform-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-bottom:22px;border:1px solid var(--ink)}
+@media(max-width:680px){.platform-stats{grid-template-columns:repeat(2,1fr)}}
+.pstat{padding:14px 16px;border-right:1px solid var(--rule);background:var(--paper-2)}
+.pstat:last-child{border-right:none}
+.pstat .v{font-family:var(--serif);font-size:24px;font-weight:600;line-height:1}
+.pstat .l{font-family:var(--mono);font-size:9.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--soft);margin-top:4px}
+
+/* ---------- Geography badges ---------- */
+.city-grid{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.city{
+  display:inline-block;padding:5px 11px;border:1px solid var(--rule);
+  font-family:var(--mono);font-size:11px;letter-spacing:0.06em;
+  background:var(--paper);transition:all 0.15s;
+}
+.city:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.city.tier1{border-color:var(--accent);color:var(--accent);font-weight:600}
+.city.tier2{border-style:dashed}
+
+/* ---------- Bar chart (CSS-only) ---------- */
+.bar-chart{margin:24px 0}
+.bar-row{display:grid;grid-template-columns:140px 1fr 70px;align-items:center;gap:12px;margin-bottom:10px;font-size:13px}
+.bar-row .name{font-weight:600}
+.bar-track{background:var(--paper-3);height:22px;position:relative;border-radius:2px;overflow:hidden}
+.bar-fill{
+  height:100%;background:linear-gradient(90deg, var(--accent) 0%, #a83820 100%);
+  display:flex;align-items:center;padding-left:8px;color:var(--paper);
+  font-family:var(--mono);font-size:11px;font-weight:600;
+  transition:width 1s ease;
+}
+.bar-row.cd .bar-fill{background:linear-gradient(90deg, var(--accent-2) 0%, #0e2419 100%)}
+.bar-row.amul .bar-fill{background:linear-gradient(90deg, var(--accent-3) 0%, #a87a26 100%)}
+.bar-row .val{font-family:var(--mono);font-size:11.5px;text-align:right;color:var(--soft)}
+
+/* ---------- Glossary ---------- */
+.glossary{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:22px 0}
+.gterm{background:var(--paper-2);padding:14px 16px;border-top:2px solid var(--accent)}
+.gterm dt{font-family:var(--serif);font-weight:700;font-size:15px;color:var(--accent-2);margin-bottom:4px}
+.gterm dd{font-size:13px;line-height:1.45;color:var(--ink);margin:0}
+
+/* ---------- Quiz ---------- */
+.quiz{
+  background:var(--paper-2);padding:24px;margin:24px 0;
+  border:1px solid var(--rule);border-top:4px solid var(--accent);
+}
+.quiz h4{margin-top:0}
+.q{margin-bottom:16px}
+.q .stem{font-weight:600;margin-bottom:8px;font-size:14.5px}
+.q .opts{display:flex;flex-direction:column;gap:5px}
+.q .opt{
+  background:var(--paper);border:1px solid var(--rule);padding:9px 13px;
+  cursor:pointer;font-size:13.5px;text-align:left;font-family:var(--sans);
+  transition:all 0.15s;border-radius:3px;
+}
+.q .opt:hover{border-color:var(--accent);background:#fff}
+.q .opt.correct{background:#d4ebd4;border-color:var(--accent-2);color:var(--accent-2);font-weight:600}
+.q .opt.wrong{background:#f3d4cc;border-color:var(--accent);color:#7a2810}
+.q .explain{margin-top:8px;font-size:12.5px;color:var(--soft);font-style:italic;display:none}
+.q .explain.show{display:block}
+
+/* ---------- Checklist ---------- */
+.checklist{margin:18px 0;padding:0;list-style:none}
+.checklist li{
+  padding:10px 0 10px 32px;position:relative;font-size:14.5px;
+  border-bottom:1px dashed var(--rule);cursor:pointer;
+}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:13px;width:18px;height:18px;
+  border:1.5px solid var(--ink);border-radius:3px;background:var(--paper);
+}
+.checklist li.done{color:var(--soft);text-decoration:line-through}
+.checklist li.done::before{background:var(--accent-2);border-color:var(--accent-2)}
+.checklist li.done::after{
+  content:"✓";position:absolute;left:4px;top:9px;color:var(--paper);
+  font-weight:700;font-size:14px;
+}
+
+/* ---------- Resource list ---------- */
+.res-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:18px 0}
+.res{
+  background:var(--paper);border:1px solid var(--rule);padding:16px 18px;
+  text-decoration:none;color:var(--ink);transition:all 0.15s;display:block;
+}
+.res:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 6px 20px rgba(13,12,10,0.07)}
+.res .type{font-family:var(--mono);font-size:9.5px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.res .ttl{font-family:var(--serif);font-weight:600;font-size:16px;line-height:1.25;margin-bottom:5px}
+.res .src{font-size:12px;color:var(--soft)}
+
+/* ---------- Footer ---------- */
+footer{
+  padding:60px 8vw;background:var(--ink);color:var(--paper);
+  font-family:var(--sans);font-size:13px;
+}
+footer .foot-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+@media(max-width:680px){footer .foot-grid{grid-template-columns:1fr}}
+footer h5{font-family:var(--mono);font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent-3);margin-bottom:12px}
+footer p,footer li{font-size:13px;color:#cdc6b6}
+footer ul{list-style:none;margin:0}
+footer li{margin-bottom:6px}
+footer .colophon{margin-top:40px;padding-top:24px;border-top:1px solid #2a2723;font-size:11px;color:#807a6e;font-family:var(--mono);letter-spacing:0.05em}
+
+/* ---------- Pull-quote ---------- */
+.pq{
+  font-family:var(--serif);font-size:clamp(24px,3vw,36px);font-weight:300;
+  line-height:1.18;letter-spacing:-0.015em;font-style:italic;
+  margin:36px 0;padding:30px 0 28px;
+  border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);
+  color:var(--accent-2);
+}
+.pq cite{display:block;font-family:var(--mono);font-style:normal;font-size:11px;letter-spacing:0.18em;color:var(--soft);text-transform:uppercase;margin-top:14px;font-weight:500}
+
+/* ---------- Two-column body ---------- */
+.two-col{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;margin:24px 0}
+@media(max-width:880px){.two-col{grid-template-columns:1fr;gap:24px}}
+.aside-card{
+  background:var(--paper-2);padding:22px;border:1px solid var(--rule);
+  position:relative;font-size:13.5px;
+}
+.aside-card h4{margin-top:0}
+.aside-card::before{
+  content:"NOTE";position:absolute;top:-8px;left:14px;background:var(--paper);
+  padding:0 8px;font-family:var(--mono);font-size:9px;letter-spacing:0.2em;color:var(--accent);font-weight:600;
+}
+
+/* ---------- Section number ---------- */
+.sec-num{
+  font-family:var(--mono);font-size:11px;letter-spacing:0.2em;color:var(--soft);
+  position:absolute;top:90px;right:8vw;
+}
+@media(max-width:680px){.sec-num{position:static;margin-bottom:14px}}
+
+/* ---------- Print ---------- */
+@media print{
+  aside.nav{display:none}
+  .shell{grid-template-columns:1fr}
+  body{background:#fff;font-size:12px}
+}
+
+/* ---------- Mobile nav toggle ---------- */
+.mobile-toggle{
+  display:none;position:fixed;top:14px;right:14px;z-index:50;
+  background:var(--ink);color:var(--paper);border:none;padding:10px 14px;
+  font-family:var(--mono);font-size:11px;letter-spacing:0.14em;cursor:pointer;
+}
+@media(max-width:980px){
+  .mobile-toggle{display:block}
+  aside.nav{display:none}
+  aside.nav.open{display:block;position:fixed;inset:0;z-index:40;background:var(--paper);overflow-y:auto}
+}
+</style>
+</head>
+<body>
+
+<button class="mobile-toggle" onclick="document.querySelector('aside.nav').classList.toggle('open')">≡ Menu</button>
+
+<div class="shell">
+
+<!-- ============= SIDEBAR ============= -->
+<aside class="nav">
+  <div class="brand">
+    <span class="mark">CD/QC</span>
+  </div>
+  <div class="brand">
+    <span class="sub">Field Manual · v1 · 2026</span>
+  </div>
+  <p class="tag">A growth & marketing operating system for Country Delight's quick commerce business.</p>
+
+  <div class="nav-group">
+    <h4>Foundations</h4>
+    <a href="#start"><span class="num">00</span>Start Here</a>
+    <a href="#cd"><span class="num">01</span>The Country Delight Context</a>
+    <a href="#qc101"><span class="num">02</span>Quick Commerce 101</a>
+    <a href="#landscape"><span class="num">03</span>Indian Q-Commerce Landscape</a>
+  </div>
+
+  <div class="nav-group">
+    <h4>The Five Platforms</h4>
+    <a href="#blinkit"><span class="num">04</span>Blinkit</a>
+    <a href="#zepto"><span class="num">05</span>Zepto</a>
+    <a href="#instamart"><span class="num">06</span>Swiggy Instamart</a>
+    <a href="#minutes"><span class="num">07</span>Flipkart Minutes</a>
+    <a href="#now"><span class="num">08</span>Amazon Now</a>
+    <a href="#compare"><span class="num">09</span>Cross-Platform Comparison</a>
+  </div>
+
+  <div class="nav-group">
+    <h4>Operations</h4>
+    <a href="#listing"><span class="num">10</span>Listing & Onboarding</a>
+    <a href="#fillrate"><span class="num">11</span>Fill Rate & Inventory</a>
+    <a href="#unit"><span class="num">12</span>Unit Economics</a>
+  </div>
+
+  <div class="nav-group">
+    <h4>Marketing & Growth</h4>
+    <a href="#advertising"><span class="num">13</span>Q-Commerce Advertising</a>
+    <a href="#brand"><span class="num">14</span>Brand & Positioning</a>
+    <a href="#performance"><span class="num">15</span>Performance Marketing</a>
+    <a href="#growth"><span class="num">16</span>Growth Frameworks</a>
+    <a href="#geo"><span class="num">17</span>Geography Analysis</a>
+    <a href="#analytics"><span class="num">18</span>Analytics & KPIs</a>
+  </div>
+
+  <div class="nav-group">
+    <h4>Toolkit</h4>
+    <a href="#playbook"><span class="num">19</span>The 90-Day Playbook</a>
+    <a href="#glossary"><span class="num">20</span>Glossary</a>
+    <a href="#resources"><span class="num">21</span>Reading List</a>
+    <a href="#quiz"><span class="num">22</span>Self-Assessment</a>
+  </div>
+</aside>
+
+<!-- ============= MAIN ============= -->
+<main>
+
+<!-- ============= HERO ============= -->
+<section class="hero" id="start">
+  <div class="hero-meta">
+    <span>Internal Field Guide</span>
+    <span>Marketing & Growth</span>
+    <span>Quick Commerce Vertical</span>
+    <span>Apr 2026</span>
+  </div>
+  <div class="hero-grid">
+    <div>
+      <h1 class="display">The Quick Commerce <em>Field Manual.</em></h1>
+      <p class="lede">A working operating system for the person handling marketing, advertising, geography analysis, and growth on Country Delight's quick commerce business across Blinkit, Zepto, Swiggy Instamart, Flipkart Minutes, and Amazon Now.</p>
+      <a href="#cd" class="scroll-cta">Begin → Section 01</a>
+    </div>
+    <div>
+      <div class="toc-card">
+        <ol>
+          <li><a href="#cd"><span class="num">01</span>The Country Delight Context</a></li>
+          <li><a href="#qc101"><span class="num">02</span>Quick Commerce 101</a></li>
+          <li><a href="#landscape"><span class="num">03</span>Market Landscape</a></li>
+          <li><a href="#blinkit"><span class="num">04–08</span>Platform Deep-Dives</a></li>
+          <li><a href="#listing"><span class="num">10–12</span>Operations</a></li>
+          <li><a href="#advertising"><span class="num">13–18</span>Marketing & Growth</a></li>
+          <li><a href="#playbook"><span class="num">19–22</span>Toolkit</a></li>
+        </ol>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="num">~$11B</div><div class="lbl">Indian Q-Comm GMV (CY25E)</div></div>
+        <div class="stat"><div class="num">~6,000</div><div class="lbl">Dark Stores Operating</div></div>
+        <div class="stat"><div class="num">~17%</div><div class="lbl">Of India Population Served</div></div>
+        <div class="stat"><div class="num">5+</div><div class="lbl">Major Platforms</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= 01 COUNTRY DELIGHT ============= -->
+<section class="section" id="cd">
+  <div class="sec-num">§ 01 / 22</div>
+  <div class="kicker"><span class="dot"></span>Foundations · Section 01</div>
+  <h2 class="section-title">The Country Delight <em>context.</em></h2>
+  <p class="lede">Before learning the platforms, learn the brand you carry into them. Country Delight is not just another FMCG company — it is a vertically integrated, full-stack D2C dairy brand built on trust, with a habit-forming subscription core and a brand-new quick commerce arm.</p>
+
+  <h3>What Country Delight is, in one paragraph</h3>
+  <p>Country Delight (CD) is a Gurugram-headquartered direct-to-consumer dairy and daily-essentials brand founded in 2015 by IIM-Indore alumni Chakradhar Gade and Nitin Kaushal. It sources milk directly from <strong>5,000+ farmers</strong>, runs its own cold chain and quality-testing infrastructure, and delivers minimally processed, traceable dairy to roughly <strong>2 million households across 25+ Indian cities</strong>. FY24 revenue was about <strong>₹1,380 Cr</strong>, up from ₹900 Cr in FY23 and ₹542 Cr in FY22. The company has raised ~$220M+ across rounds (Orios, Z47, Temasek, Elevation), is reportedly valued near $820M, and is targeting an IPO around 2026.</p>
+
+  <div class="two-col">
+    <div>
+      <h3>The five strategic pillars</h3>
+      <ol>
+        <li><strong>Vertical integration.</strong> CD owns farm relationships, chillers, processing, cold chain, and last mile. It is not a marketplace.</li>
+        <li><strong>Trust as a moat.</strong> The "DRDO milk-testing kit" campaign, NMR-tested honey, and "Just Milk, Nothing Else" positioning all sell purity, not price.</li>
+        <li><strong>Habit, not impulse.</strong> The subscription model (daily milk delivery) creates sticky, multi-year customer LTV — fundamentally different from Q-commerce's impulse buy.</li>
+        <li><strong>Adjacency expansion.</strong> Started with milk → curd, paneer, ghee → eggs, bread → pulses, oils, smoothies → fresh produce → quick delivery.</li>
+        <li><strong>Quality premium pricing.</strong> Products price 12–15% above mass alternatives; the price gap is justified by visible freshness ("thick malai") and traceability.</li>
+      </ol>
+    </div>
+    <div class="aside-card">
+      <h4>Where you fit</h4>
+      <p>You handle marketing & growth across the Q-commerce surface. That means three jobs at once:</p>
+      <ol>
+        <li><strong>Brand custodian</strong> — protecting CD's premium-trust positioning when it sits on a shelf next to Amul.</li>
+        <li><strong>Channel operator</strong> — running listings, ads, and promotions across five competing platforms with different rules.</li>
+        <li><strong>Geography analyst</strong> — knowing where to push, where to harvest, where to wait.</li>
+      </ol>
+    </div>
+  </div>
+
+  <h3>The strategic tension you have to manage</h3>
+  <div class="callout">
+    Country Delight is built for <em>habit buying</em>. Quick commerce is built for <em>impulse buying</em>. Your job is to get CD on the impulse shelf without diluting the habit brand.
+    <cite>The core operating tension</cite>
+  </div>
+  <p>This tension shows up everywhere — in pricing (subscription discount vs. Q-commerce list price), in pack sizes (1L subscription pouch vs. impulse 200ml), in messaging (purity stories take time; impulse banners have 2 seconds), and in customer LTV models (subscriber worth ₹50K+ vs. Q-commerce buyer worth ₹2–5K). Hold this tension consciously in every decision.</p>
+
+  <h3>Competitive positioning map</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Player</th><th>Core promise</th><th>Model</th><th>Pricing</th><th>Where they win</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Amul / Mother Dairy</strong></td><td>Reliability, ubiquity</td><td>Cooperative, retailer network</td><td>Mass</td><td>Booths, kirana, scale</td></tr>
+      <tr><td><strong>Country Delight</strong></td><td>Purity, freshness, traceability</td><td>Full-stack D2C, subscription</td><td>Premium (+12–15%)</td><td>App subscriptions, urban gated</td></tr>
+      <tr><td><strong>Akshayakalpa</strong></td><td>Organic, ethical</td><td>D2C + select retail</td><td>Super-premium</td><td>Bengaluru affluent</td></tr>
+      <tr><td><strong>Blinkit / Zepto private label</strong></td><td>Speed + value</td><td>Q-commerce inventory</td><td>Aggressive</td><td>Impulse, last-minute</td></tr>
+      <tr><td><strong>Milkbasket (now JioMart)</strong></td><td>Pre-dawn slot delivery</td><td>Subscription + flexible</td><td>Mid</td><td>Bengaluru, Hyderabad</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>The Q-commerce launch — what's actually happening</h3>
+  <p>In late 2024, CD piloted a <strong>10–15 minute delivery service in Gurugram</strong>, available 6 AM to 9 PM, offering nearly all subscription SKUs. This is the company's third delivery format (alongside next-morning subscriptions and the older 30–40 minute rapid service). The pilot has been expanding city-by-city through 2025–2026.</p>
+  <p>You will operate in two parallel modes: (a) <strong>CD's own quick app</strong> in select catchments where the company runs its own infra, and (b) <strong>CD as a brand listed on the five external Q-commerce platforms</strong>, which is where most of this manual lives.</p>
+
+  <div class="warn">Country Delight on Blinkit/Zepto/Instamart competes against Amul's 16+ milk variants per platform, plus platform-private-label dairy. Winning shelf in this category is harder than in any other CD adjacency.</div>
+</section>
+
+
+<!-- ============= 02 QC 101 ============= -->
+<section class="section" id="qc101">
+  <div class="sec-num">§ 02 / 22</div>
+  <div class="kicker"><span class="dot"></span>Foundations · Section 02</div>
+  <h2 class="section-title">Quick commerce, <em>from first principles.</em></h2>
+  <p class="lede">If you skip these definitions, every meeting will feel like jargon. Lock these in.</p>
+
+  <div class="defn">
+    <div class="term">Quick Commerce (Q-commerce)</div>
+    <p>App-initiated retail where products picked from a hyperlocal "dark store" reach the customer's doorstep in under 30 minutes — typically 8–15. The promise is not breadth (Amazon) but speed and proximity.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term">Dark Store / Micro-Fulfilment Centre (MFC)</div>
+    <p>A 1,500–4,000 sq.ft. closed-access warehouse inside a 2–3 km residential catchment, optimised for picking, not browsing. Stocks 2,500–30,000 SKUs depending on platform and city. Walk-ins not allowed.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term">Catchment</div>
+    <p>The geographic radius (typically 2 km in metros, 3–4 km in tier 2) a single dark store serves. Two stores can have overlapping catchments in dense areas.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term">SKU (Stock Keeping Unit)</div>
+    <p>One distinct sellable unit — e.g., "CD Toned Milk 500ml" and "CD Toned Milk 1L" are two SKUs. Each platform tracks performance per SKU per city per dark store.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term">Pin-code level fulfilment</div>
+    <p>Q-commerce is a pin-code business, not a city business. Your product can be live in Bandra and out-of-stock in Andheri the same day. Plan, report, and optimise by pin code.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term">First-Party (1P) vs. Marketplace (3P)</div>
+    <p><strong>1P</strong>: platform owns inventory (Blinkit ~90% 1P now). <strong>3P</strong>: brand or distributor owns inventory and platform takes commission (Instamart still partially 3P). 1P gives platforms pricing control; 3P gives brands more upside but more risk.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term">Fill Rate</div>
+    <p>The % of times your product is actually in stock when a customer in that catchment searches for it. Below 95–98% and the platform algorithm starts demoting you. This is the single most important operational metric.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term">AOV (Average Order Value)</div>
+    <p>Average ₹ value per Q-commerce basket. Industry sits at ₹500–625 in 2026. Mumbai ~₹541, Delhi NCR ~₹494 (Datum 2024 study). AOV is the single biggest profitability lever for platforms — driving you to be in larger baskets.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term">GOV / GMV</div>
+    <p>Gross Order Value / Gross Merchandise Value — total ₹ value of products sold through the platform before discounts and commissions. The headline number every Q-commerce earnings call leads with.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term">Take Rate</div>
+    <p>The platform's commission as a % of GOV. For grocery / dairy this is typically 8–18% depending on price band and category. Plus listing fees, ad spend, storage, fulfilment fees.</p>
+  </div>
+
+  <h3>The basic flow, end-to-end</h3>
+  <p>A customer in Koramangala opens Zepto. The app detects their pin code and renders only SKUs available in the nearest dark store (~2 km away). She searches "milk", sees Country Delight at position 3 (organic) and Amul at position 1 with a yellow "ad" badge. She adds a 500ml CD Toned Milk pouch. A picker inside the dark store picks it from a shelf in under 90 seconds, hands it to a delivery rider waiting at the door, who reaches her gate in 8 minutes. Total time from tap to door: 11 minutes. CD pays Zepto a commission, an ad fee (if running), a storage fee per day per unit, and an inwarding fee per unit received at the dark store.</p>
+</section>
+
+
+<!-- ============= 03 LANDSCAPE ============= -->
+<section class="section" id="landscape">
+  <div class="sec-num">§ 03 / 22</div>
+  <div class="kicker"><span class="dot"></span>Foundations · Section 03</div>
+  <h2 class="section-title">The Indian Q-commerce <em>landscape.</em></h2>
+  <p class="lede">Five players (now six with Reliance JioMart) accounting for &gt;90% of the market. Roughly 6,000 dark stores serving ~230 million people in ~2,600 pin codes — about 17% of India's population.</p>
+
+  <h3>Market share, April 2026</h3>
+  <div class="bar-chart">
+    <div class="bar-row"><div class="name">Blinkit</div><div class="bar-track"><div class="bar-fill" style="width:48%">48%</div></div><div class="val">~46–50%</div></div>
+    <div class="bar-row"><div class="name">Zepto</div><div class="bar-track"><div class="bar-fill" style="width:29%">29%</div></div><div class="val">~21–29%</div></div>
+    <div class="bar-row"><div class="name">Swiggy Instamart</div><div class="bar-track"><div class="bar-fill" style="width:25%">25%</div></div><div class="val">~23–27%</div></div>
+    <div class="bar-row"><div class="name">Flipkart Minutes</div><div class="bar-track"><div class="bar-fill" style="width:8%">8%</div></div><div class="val">~7–9%</div></div>
+    <div class="bar-row"><div class="name">JioMart Quick</div><div class="bar-track"><div class="bar-fill" style="width:7%">7%</div></div><div class="val">~6–8%</div></div>
+    <div class="bar-row"><div class="name">Amazon Now</div><div class="bar-track"><div class="bar-fill" style="width:4%">4%</div></div><div class="val">~3–5%</div></div>
+    <div class="bar-row"><div class="name">BB Now</div><div class="bar-track"><div class="bar-fill" style="width:5%">5%</div></div><div class="val">~5–7%</div></div>
+  </div>
+  <p style="font-size:12px;color:var(--soft);margin-top:-6px"><em>Source synthesis: Bernstein, UBS, Datum Intelligence, Redseer, Q3 FY26 filings. Shares vary by methodology (GOV vs. orders vs. NMV) and by city. Treat as directional, not gospel.</em></p>
+
+  <h3>Daily orders (April 2026)</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Platform</th><th>Daily orders</th><th>Dark stores</th><th>Cities</th><th>AOV</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Blinkit</strong></td><td>~2.6M</td><td>~2,200 (target 3,000 by Mar '27)</td><td>153+</td><td>~₹670</td></tr>
+      <tr><td><strong>Zepto</strong></td><td>~1.5–1.7M</td><td>~1,000–1,200</td><td>15+ metros</td><td>~₹520</td></tr>
+      <tr><td><strong>Swiggy Instamart</strong></td><td>~1.2M</td><td>~1,100 (128 cities)</td><td>100+</td><td>~₹620</td></tr>
+      <tr><td><strong>JioMart Quick</strong></td><td>~1.6M</td><td>~800</td><td>30+</td><td>~₹450</td></tr>
+      <tr><td><strong>Flipkart Minutes</strong></td><td>~700K (est)</td><td>~800–850 (target 1,500 by Dec '26)</td><td>200+ (incl. tier 2/3)</td><td>~₹500</td></tr>
+      <tr><td><strong>Amazon Now</strong></td><td>~250K (est)</td><td>~330–500 (rolling out 1,000+ MFCs)</td><td>3 → 100 (planned)</td><td>~₹500–600</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Where it's going</h3>
+  <ul>
+    <li><strong>Total addressable market.</strong> Q-commerce GOV reached ~$6.1B in CY24 (173% 3-year CAGR). Datum projects ~$12.9B for CY25 and ~$59B by CY30 (36% CAGR). IBEF / Cornell project ₹3.1 lakh crore (~$35B) by 2030.</li>
+    <li><strong>Geographic expansion.</strong> Top 8 cities still drive most demand and almost all profitability (~3,800 of 6,000 dark stores). Tier-2 push is real but unprofitable for 6–12 months per store.</li>
+    <li><strong>Category expansion.</strong> Non-grocery share rising fast — Instamart non-grocery now 18.5% of GOV (up from 7% YoY). Electronics, beauty, fashion driving AOV up.</li>
+    <li><strong>The E-commerce giants entering.</strong> Flipkart adding ~100 stores/month in 2026; Amazon investing ₹2,800 Cr to scale Now to 100 cities. Walmart & Amazon balance sheets are reshaping unit economics for everyone.</li>
+    <li><strong>Profitability.</strong> Blinkit is structurally EBITDA-positive at cluster level. Instamart targets contribution-margin breakeven by Jun '26. Zepto still burning. Redseer expects sector contribution margins of +6–7% by end-2026.</li>
+  </ul>
+
+  <div class="pq">"Quick commerce is no longer just about logistics; it's becoming a key part of the media mix. The spaces that didn't exist in your plan a year ago are now demanding attention."<cite>Agency Reporter, 2026</cite></div>
+
+  <h3>Regional split (CY25)</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Region</th><th>Share</th><th>Anchor cities</th><th>Notes for CD</th></tr></thead>
+    <tbody>
+      <tr><td><strong>West</strong></td><td>31%</td><td>Mumbai, Pune, Ahmedabad</td><td>Highest AOV (Mumbai ₹541). Premium dairy works.</td></tr>
+      <tr><td><strong>North</strong></td><td>~28%</td><td>Delhi NCR, Jaipur, Lucknow, Chandigarh</td><td>Delhi NCR is single largest catchment. CD's strongest geography.</td></tr>
+      <tr><td><strong>South</strong></td><td>~26%</td><td>Bengaluru, Hyderabad, Chennai, Kochi</td><td>Tech-savvy, early adopters. Strong CD presence already.</td></tr>
+      <tr><td><strong>East</strong></td><td>~9%</td><td>Kolkata, Bhubaneswar</td><td>Fastest-growing (14% CAGR). Underpenetrated.</td></tr>
+      <tr><td><strong>Central</strong></td><td>~6%</td><td>Indore, Bhopal, Raipur</td><td>Emerging. Mostly Flipkart/Amazon-led expansion.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+
+<!-- ============= 04 BLINKIT ============= -->
+<section class="section" id="blinkit">
+  <div class="sec-num">§ 04 / 22</div>
+  <div class="kicker"><span class="dot"></span>Platform Deep-Dive · Section 04</div>
+  <h2 class="section-title">Platform 1 — <em>Blinkit.</em></h2>
+
+  <div class="platform-header">
+    <div>
+      <div class="name">Blink<em>it</em></div>
+      <div class="tag-line">"Everything delivered in minutes" — owned by Eternal (Zomato)</div>
+    </div>
+  </div>
+  <div class="platform-stats">
+    <div class="pstat"><div class="v">~50%</div><div class="l">Market Share</div></div>
+    <div class="pstat"><div class="v">~2,200</div><div class="l">Dark Stores</div></div>
+    <div class="pstat"><div class="v">153+</div><div class="l">Cities</div></div>
+    <div class="pstat"><div class="v">~₹670</div><div class="l">AOV</div></div>
+  </div>
+
+  <h3>Origin & ownership</h3>
+  <p>Founded 2013 as <strong>Grofers</strong> by Albinder Dhindsa & Saurabh Kumar. Pivoted to 10-min model in 2021 and rebranded to Blinkit. Acquired by Zomato (now <strong>Eternal Ltd</strong>) in August 2022 for ~$568M in all-stock deal. As of Feb 2026, Albinder Dhindsa is <strong>Group CEO of Eternal</strong> — meaning Blinkit now effectively steers the parent group's strategy. Headquartered in Gurugram.</p>
+
+  <h3>Operating model</h3>
+  <ul>
+    <li><strong>1P inventory-led.</strong> ~90% of sales through Blinkit-owned inventory under SOR (Sale-Or-Return) agreements. Brands ship to mother warehouses; Blinkit allocates to dark stores.</li>
+    <li><strong>Densest dark store network</strong> in metros. Strategy: depth over breadth. Top 10 cities will absorb most of the 3,000-store target.</li>
+    <li><strong>First Q-commerce player to be EBITDA-positive at cluster level.</strong> January 2026: dropped the "10-minute" tagline, moving to "30,000+ products at your doorstep" — signalling a shift from speed-fetishism to assortment.</li>
+    <li><strong>Average delivery: ~12 minutes.</strong> Per-store GOV grew from ~₹6 lakh/day to ~₹10 lakh/day across 2024.</li>
+  </ul>
+
+  <h3>Geography</h3>
+  <p><strong>Top markets (by GOV concentration):</strong></p>
+  <div class="city-grid">
+    <span class="city tier1">Delhi NCR</span>
+    <span class="city tier1">Bengaluru</span>
+    <span class="city tier1">Mumbai</span>
+    <span class="city tier1">Hyderabad</span>
+    <span class="city tier1">Pune</span>
+    <span class="city tier1">Chennai</span>
+    <span class="city">Kolkata</span>
+    <span class="city">Ahmedabad</span>
+    <span class="city">Chandigarh</span>
+    <span class="city">Jaipur</span>
+    <span class="city tier2">Lucknow</span>
+    <span class="city tier2">Indore</span>
+    <span class="city tier2">Kochi</span>
+    <span class="city tier2">Coimbatore</span>
+    <span class="city tier2">+140 more</span>
+  </div>
+  <p>Delhi NCR alone reportedly contributes the largest single share. Bengaluru is "less than 30% of Delhi NCR's GOV" per past Eternal disclosures — meaning even Blinkit's #2 market has 4×+ headroom.</p>
+
+  <h3>What it means for Country Delight on Blinkit</h3>
+  <div class="do-dont">
+    <div class="do">
+      <h4>Do</h4>
+      <ul>
+        <li>Treat Blinkit as your <strong>scale channel</strong> — biggest impulse audience for dairy.</li>
+        <li>Lead with <strong>Delhi NCR + Bengaluru</strong> — match Blinkit's density.</li>
+        <li>Use Seller Hub data <strong>before launch</strong> to plan keywords & SKUs.</li>
+        <li>Treat the ₹25,000/SKU listing fee as <strong>media spend</strong>, not shelf rental.</li>
+      </ul>
+    </div>
+    <div class="dont">
+      <h4>Don't</h4>
+      <ul>
+        <li>Don't over-discount — Blinkit users are quality-driven; CD has pricing power.</li>
+        <li>Don't ignore Daily Run Rate; under-velocity SKUs get demoted fast.</li>
+        <li>Don't forget storage cost (₹1/unit/day) — perishables can bleed.</li>
+        <li>Don't list in tier-3 cities Blinkit barely covers — it's vanity.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Listing structure (the Level system)</h3>
+  <p>Every new SKU starts at <strong>Trial</strong> level (under 100 units in one city). To progress to Level 1, 2, 3, and Level 4 (pan-India), the SKU must hit specific sales velocity targets in rolling 30-day windows. Advertising drives early-velocity discovery. Reaching Level 2+ unlocks more dark store coverage, which in turn unlocks more visibility — a compounding loop.</p>
+
+  <h3>Fee structure (approximate)</h3>
+  <ul>
+    <li><strong>Commission:</strong> ~2% on items below ₹300, scaling to ~18% above ₹1,200</li>
+    <li><strong>Fulfilment fee:</strong> ~₹50 per order</li>
+    <li><strong>Inwarding fee:</strong> ~₹5 per unit received</li>
+    <li><strong>Storage fee:</strong> ~₹1 per unit per day (the silent margin killer)</li>
+    <li><strong>Listing fee:</strong> ~₹25,000 per SKU per state (returned as ad credits)</li>
+    <li>All fees attract 18% GST. Need 60–70% gross margin to make economics work.</li>
+  </ul>
+
+  <h3>Ad ecosystem</h3>
+  <ul>
+    <li><strong>Self-serve Seller Hub</strong> — Blinkit's biggest brand-side advantage. Real-time keyword data, conversion data, ad campaign management.</li>
+    <li><strong>Ad formats:</strong> Search-result ads (top of search), Category-page ads, Homepage banners, Product detail page placements, Recommendation slots ("you may also like").</li>
+    <li><strong>Product Booster</strong> campaign — keyword-targeted, deployable from Day 1 of listing.</li>
+    <li><strong>Ad revenue</strong> grew 220% YoY in Q3 FY24 — more than 2× the order growth rate. Brands are paying more per impression.</li>
+  </ul>
+</section>
+
+
+<!-- ============= 05 ZEPTO ============= -->
+<section class="section" id="zepto">
+  <div class="sec-num">§ 05 / 22</div>
+  <div class="kicker"><span class="dot"></span>Platform Deep-Dive · Section 05</div>
+  <h2 class="section-title">Platform 2 — <em>Zepto.</em></h2>
+
+  <div class="platform-header">
+    <div>
+      <div class="name">Z<em>epto</em></div>
+      <div class="tag-line">"Groceries delivered in 10 minutes" — independent, IPO-bound</div>
+    </div>
+  </div>
+  <div class="platform-stats">
+    <div class="pstat"><div class="v">~29%</div><div class="l">Market Share</div></div>
+    <div class="pstat"><div class="v">~1,000+</div><div class="l">Dark Stores</div></div>
+    <div class="pstat"><div class="v">15+</div><div class="l">Cities</div></div>
+    <div class="pstat"><div class="v">~₹520</div><div class="l">AOV</div></div>
+  </div>
+
+  <h3>Origin & ownership</h3>
+  <p>Founded 2021 by <strong>Aadit Palicha & Kaivalya Vohra</strong>, two then-19-year-old Stanford dropouts. Headquartered in Mumbai. Built around the literal "10-minute" promise as an identity, not a feature. Last raised <strong>$450M at $7B valuation in October 2025</strong> (CalPERS-led), held ~$900M cash heading into 2026. Filed for ₹11,000 Cr IPO (target listing Jul–Sep 2026 at ~$7–8B). FY25 turnover ₹9,668 Cr (+129% YoY); FY25 net loss widened to ₹3,367 Cr (+177% YoY).</p>
+
+  <h3>Operating model</h3>
+  <ul>
+    <li><strong>Highest density per city.</strong> ~1.7M orders/day across only ~15 cities = highest order density per dark store in the industry.</li>
+    <li><strong>Hybrid 1P + Marketplace.</strong> Created "Zepto Marketplace Pvt Ltd" in Oct 2024 to onboard Partner-Operated Dark Stores (PODS). Major-market commission to franchisees ~3% of GOV — above industry norm to attract quality operators.</li>
+    <li><strong>Adjacency expansion:</strong> <strong>Zepto Café</strong> (food, separate app since Dec '24), <strong>Zepto Pharmacy</strong> (10-min meds since Aug '25, in DEL/MUM/BLR/HYD), <strong>Zepto Atom</strong> (subscription analytics for brands), retail media advertising business.</li>
+    <li>~60% of mature dark stores reportedly EBITDA-positive at store level.</li>
+  </ul>
+
+  <h3>Geography</h3>
+  <div class="city-grid">
+    <span class="city tier1">Mumbai</span>
+    <span class="city tier1">Bengaluru</span>
+    <span class="city tier1">Delhi NCR</span>
+    <span class="city tier1">Hyderabad</span>
+    <span class="city tier1">Chennai</span>
+    <span class="city tier1">Pune</span>
+    <span class="city">Kolkata</span>
+    <span class="city">Ahmedabad</span>
+    <span class="city">Chandigarh</span>
+    <span class="city tier2">Jaipur</span>
+    <span class="city tier2">Indore</span>
+    <span class="city tier2">Coimbatore</span>
+    <span class="city tier2">Lucknow</span>
+  </div>
+  <p>Zepto's footprint is <strong>narrow but deep</strong>. Where Zepto exists, it usually has the densest local store grid. Where it doesn't, the gap is total. Plan accordingly.</p>
+
+  <h3>What it means for Country Delight on Zepto</h3>
+  <div class="do-dont">
+    <div class="do">
+      <h4>Do</h4>
+      <ul>
+        <li>Treat Zepto as your <strong>premium / impulse channel</strong> — younger, urban, higher trust in new brands.</li>
+        <li>Lead with <strong>Mumbai + Bengaluru</strong>; that's where Zepto's density beats everyone.</li>
+        <li>Use <strong>Swap and Save</strong> ads against Amul / Mother Dairy SKUs.</li>
+        <li>Consider <strong>Zepto Atom</strong> if data matters more than ad spend.</li>
+      </ul>
+    </div>
+    <div class="dont">
+      <h4>Don't</h4>
+      <ul>
+        <li>Don't expect a Blinkit-like self-serve onboarding — Zepto is category-team-led.</li>
+        <li>Don't plan a fast launch — onboarding takes 4–8 weeks vs. Blinkit's 2–3.</li>
+        <li>Don't chase tier-2 expansion on Zepto in 2026 — it's not there yet.</li>
+        <li>Don't ignore Zepto Café — could become a discovery surface.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Ad ecosystem (Zepto's unique edge)</h3>
+  <p>Zepto offers <strong>Swap and Save</strong> — when a customer adds a competitor's product to cart, Zepto shows your product as a better-value swap with a one-tap switch. Highest purchase-intent ad format on any Indian Q-commerce platform. Works best when CD has clear pricing parity or quality differentiation vs. Amul/Mother Dairy in that catchment.</p>
+
+  <h3>Fee structure</h3>
+  <ul>
+    <li>Similar Vendor/PO model to Blinkit, with category-team negotiated commission</li>
+    <li><strong>Zepto Atom subscription:</strong> ~₹30,000/month for brand analytics</li>
+    <li>Onboarding 4–8 weeks (vs. Blinkit's faster Seller Hub flow)</li>
+    <li>All fees + 18% GST</li>
+  </ul>
+</section>
+
+
+<!-- ============= 06 INSTAMART ============= -->
+<section class="section" id="instamart">
+  <div class="sec-num">§ 06 / 22</div>
+  <div class="kicker"><span class="dot"></span>Platform Deep-Dive · Section 06</div>
+  <h2 class="section-title">Platform 3 — <em>Swiggy Instamart.</em></h2>
+
+  <div class="platform-header">
+    <div>
+      <div class="name">Insta<em>mart</em></div>
+      <div class="tag-line">"Groceries in minutes" — quick commerce arm of Swiggy Limited (publicly listed)</div>
+    </div>
+  </div>
+  <div class="platform-stats">
+    <div class="pstat"><div class="v">~25%</div><div class="l">Market Share</div></div>
+    <div class="pstat"><div class="v">~1,100</div><div class="l">Dark Stores</div></div>
+    <div class="pstat"><div class="v">100+</div><div class="l">Cities (broadest)</div></div>
+    <div class="pstat"><div class="v">~₹620</div><div class="l">AOV</div></div>
+  </div>
+
+  <h3>Origin & ownership</h3>
+  <p>Launched <strong>August 2020</strong> by Swiggy (founded 2014, HQ Bengaluru, IPO Nov 2024 at ₹390/share, $11.3B valuation). Built on top of Swiggy's existing food delivery rider network, app, and 24M+ MAU base. Instamart now contributes <strong>~40% of Swiggy's consolidated revenue</strong>. CFO has publicly indicated likely future shift to inventory-led model (currently more marketplace-heavy).</p>
+
+  <h3>Operating model</h3>
+  <ul>
+    <li><strong>Hybrid marketplace</strong> — heavier 3P share than Blinkit. Brands or distributors own inventory at dark stores; Swiggy facilitates.</li>
+    <li><strong>Broadest geographic footprint</strong> — 100+ cities, including aggressive tier-2/3 push (Raipur, Siliguri, Jodhpur, Thanjavur).</li>
+    <li><strong>Megapods</strong> — 10,000–12,000 sq.ft. dark stores housing up to 50,000 SKUs (vs. typical 2,500–4,000 sq.ft.). Used in big metros to expand assortment 3×.</li>
+    <li><strong>Profitability path:</strong> targeting contribution-margin breakeven Q4 FY26 (Apr–Jun '26 quarter). Q2 FY26 contribution loss ~₹181 Cr at -2.6% margin.</li>
+    <li><strong>1 in 4 new users in 2025 came from tier 2/3 cities</strong> — most underpenetrated geographies at scale.</li>
+    <li><strong>Standalone Instamart app</strong> launched in early 2026 — separate from Swiggy main app.</li>
+  </ul>
+
+  <h3>Geography (broadest in industry)</h3>
+  <div class="city-grid">
+    <span class="city tier1">Bengaluru</span>
+    <span class="city tier1">Delhi NCR</span>
+    <span class="city tier1">Mumbai</span>
+    <span class="city tier1">Hyderabad</span>
+    <span class="city tier1">Chennai</span>
+    <span class="city tier1">Pune</span>
+    <span class="city">Kolkata</span>
+    <span class="city">Ahmedabad</span>
+    <span class="city tier2">Jaipur</span>
+    <span class="city tier2">Lucknow</span>
+    <span class="city tier2">Indore</span>
+    <span class="city tier2">Coimbatore</span>
+    <span class="city tier2">Kochi</span>
+    <span class="city tier2">Chandigarh</span>
+    <span class="city tier2">Visakhapatnam</span>
+    <span class="city tier2">Raipur</span>
+    <span class="city tier2">Siliguri</span>
+    <span class="city tier2">Jodhpur</span>
+    <span class="city tier2">+80 more</span>
+  </div>
+  <p>Delhi NCR + Bengaluru together account for ~30% of Instamart's network. The rest is more dispersed than competitors.</p>
+
+  <h3>What it means for Country Delight on Instamart</h3>
+  <div class="do-dont">
+    <div class="do">
+      <h4>Do</h4>
+      <ul>
+        <li>Use Instamart as your <strong>geographic expansion lever</strong> — only platform reaching CD's tier-2 white space at scale.</li>
+        <li>Bundle with Swiggy's food ecosystem promos (Swiggy One subscription cross-sell).</li>
+        <li>Watch the <strong>Vendor Score</strong> closely (LTA + Fill Rate + OTIF). Low scores = SKU delisted.</li>
+        <li>Test megapods in metros for premium dairy variants.</li>
+      </ul>
+    </div>
+    <div class="dont">
+      <h4>Don't</h4>
+      <ul>
+        <li>Don't assume marketplace 3P means lower discipline — POs are tightly tracked.</li>
+        <li>Don't ignore OTIF (On-Time-In-Full) at PO level — monitor proactively.</li>
+        <li>Don't compete with Blinkit's ad budgets — pick narrower keywords.</li>
+        <li>Don't scatter listings across 100 cities; pick 12 to win.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Ad ecosystem</h3>
+  <ul>
+    <li><strong>Sponsored search</strong> at top of category & search results</li>
+    <li><strong>Banner ads</strong> on home & category pages</li>
+    <li><strong>Coupon + cashback</strong> co-funded with Swiggy</li>
+    <li><strong>Sample dispatch</strong> as add-on to existing baskets — strong for new product trial</li>
+    <li><strong>Higher non-grocery share</strong> growing — 18.5% of GOV vs. 7% YoY. Means dairy faces less ad competition than on Blinkit.</li>
+  </ul>
+</section>
+
+
+<!-- ============= 07 FLIPKART MINUTES ============= -->
+<section class="section" id="minutes">
+  <div class="sec-num">§ 07 / 22</div>
+  <div class="kicker"><span class="dot"></span>Platform Deep-Dive · Section 07</div>
+  <h2 class="section-title">Platform 4 — <em>Flipkart Minutes.</em></h2>
+
+  <div class="platform-header">
+    <div>
+      <div class="name">Flipkart <em>Minutes</em></div>
+      <div class="tag-line">"10-minute everything" — Walmart-backed challenger going wide, not deep</div>
+    </div>
+  </div>
+  <div class="platform-stats">
+    <div class="pstat"><div class="v">~8%</div><div class="l">Market Share</div></div>
+    <div class="pstat"><div class="v">~800–850</div><div class="l">Dark Stores (target 1,500 by Dec '26)</div></div>
+    <div class="pstat"><div class="v">200+</div><div class="l">Cities (incl. tier 2/3)</div></div>
+    <div class="pstat"><div class="v">~₹500</div><div class="l">AOV</div></div>
+  </div>
+
+  <h3>Origin & ownership</h3>
+  <p>Launched <strong>August 2024</strong> by Flipkart (Walmart-owned). Late entrant but moving fast. Adding ~100 dark stores per month in 2026. Targeting 250 cities by mid-2026. Now operates 100 stores in Bengaluru, ~130 in NCR. Flipkart IPO is in pitch stage — Minutes is the strategic narrative.</p>
+
+  <h3>Operating model</h3>
+  <ul>
+    <li><strong>Walmart DNA: TAM-expansion strategy.</strong> Unlike Blinkit's metro-density approach, Flipkart attacks tier 2/3 first. ~25–30% of Q-commerce orders already from small towns.</li>
+    <li><strong>Aggressive discounting</strong> — 23–24% sample-basket discount per Jefferies. Walmart balance sheet absorbs the burn.</li>
+    <li><strong>High-value cross-pollination</strong> — leverages Flipkart's electronics, fashion, smartphones legacy. ~20% of Minutes basket is non-grocery; "15-Minute Mobiles" growing fast.</li>
+    <li><strong>Hybrid model</strong> — partners with third-party enablers for capex+ops in some cities; bears costs internally in others.</li>
+    <li><strong>50–60% of Flipkart e-commerce users</strong> reportedly also use Minutes — built-in distribution.</li>
+    <li><strong>Mature stores process 1,000–1,100 orders/day</strong>; monthly growth 16–18%.</li>
+  </ul>
+
+  <h3>Geography</h3>
+  <div class="city-grid">
+    <span class="city tier1">Bengaluru (~100 stores)</span>
+    <span class="city tier1">Delhi NCR (~130 stores)</span>
+    <span class="city tier1">Mumbai</span>
+    <span class="city tier1">Hyderabad</span>
+    <span class="city tier1">Chennai</span>
+    <span class="city">Kolkata</span>
+    <span class="city">Pune</span>
+    <span class="city">Ahmedabad</span>
+    <span class="city tier2">Rohtak</span>
+    <span class="city tier2">Muzaffarpur</span>
+    <span class="city tier2">Hajipur</span>
+    <span class="city tier2">Arrah</span>
+    <span class="city tier2">Chhapra</span>
+    <span class="city tier2">Zirakpur</span>
+    <span class="city tier2">Mohali</span>
+    <span class="city tier2">Bihar Sharif</span>
+    <span class="city tier2">Asansol</span>
+    <span class="city tier2">Durgapur</span>
+    <span class="city tier2">Sonipat</span>
+    <span class="city tier2">Panchkula</span>
+    <span class="city tier2">+180 more</span>
+  </div>
+  <p><strong>Standout fact:</strong> Flipkart Minutes is in cities that Blinkit and Zepto don't serve at all. For CD, that's both opportunity and warning — no peer benchmarks exist there.</p>
+
+  <h3>What it means for Country Delight on Minutes</h3>
+  <div class="do-dont">
+    <div class="do">
+      <h4>Do</h4>
+      <ul>
+        <li>Use Minutes for <strong>tier 2/3 brand-building</strong> where CD has zero physical presence.</li>
+        <li>Match (or near-match) Flipkart's discount levels to ride their promo machine.</li>
+        <li>Bundle with Flipkart's electronics promos (e.g., Big Billion Days) for novel co-marketing.</li>
+        <li>Test new SKUs cheaply — lower competitive shelf pressure than Blinkit/Zepto.</li>
+      </ul>
+    </div>
+    <div class="dont">
+      <h4>Don't</h4>
+      <ul>
+        <li>Don't expect tier-2 city economics to look like Bengaluru — they won't.</li>
+        <li>Don't bank on Minutes for impulse premium; user base is more value-driven.</li>
+        <li>Don't ignore the standalone-app rollout when it lands — discovery shifts.</li>
+        <li>Don't replicate metro pricing on Minutes — the user is more price-elastic.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Ad ecosystem</h3>
+  <ul>
+    <li>Less developed than Blinkit/Zepto/Instamart. Sponsored placements available; limited self-serve.</li>
+    <li>Heavy use of <strong>platform-funded discounts</strong> (Walmart subsidy) — brand contribution often lower than other platforms.</li>
+    <li>Flipkart is the largest Indian advertiser into its own ecosystem — Minutes ads bundle into broader Flipkart media buys.</li>
+  </ul>
+</section>
+
+
+<!-- ============= 08 AMAZON NOW ============= -->
+<section class="section" id="now">
+  <div class="sec-num">§ 08 / 22</div>
+  <div class="kicker"><span class="dot"></span>Platform Deep-Dive · Section 08</div>
+  <h2 class="section-title">Platform 5 — <em>Amazon Now.</em></h2>
+
+  <div class="platform-header">
+    <div>
+      <div class="name">Amazon <em>Now</em></div>
+      <div class="tag-line">"Daily essentials in minutes" — Amazon's post-Fresh quick commerce reset</div>
+    </div>
+  </div>
+  <div class="platform-stats">
+    <div class="pstat"><div class="v">~4%</div><div class="l">Market Share</div></div>
+    <div class="pstat"><div class="v">~330–500</div><div class="l">Dark Stores (1,000+ MFC plan)</div></div>
+    <div class="pstat"><div class="v">3 → 100</div><div class="l">Cities (planned)</div></div>
+    <div class="pstat"><div class="v">~₹500–600</div><div class="l">AOV</div></div>
+  </div>
+
+  <h3>Origin & ownership</h3>
+  <p>Launched <strong>June 2025 in Bengaluru</strong>, expanded to Delhi (Jul '25) and Mumbai. Amazon's response to its own legacy 4–24 hour Amazon Fresh model losing relevance to true Q-commerce. <strong>Amazon Fresh is being wound down in 10–15 major cities</strong>, with resources pivoted to Now. Amazon India committed <strong>₹2,800 Cr</strong> to scale operations. April 2026: announced expansion to <strong>100 cities</strong> with <strong>1,000+ MFCs</strong>.</p>
+
+  <h3>Operating model</h3>
+  <ul>
+    <li><strong>Amazon funds dark store capex</strong> and pays rent; partner enablers manage daily ops + last-mile.</li>
+    <li><strong>Mature stores: 1,200–1,500 daily orders</strong>; break-even at ~1,400–1,500 orders @ ₹500–600 AOV (per UBS).</li>
+    <li><strong>Curated assortment</strong> — daily essentials, personal care, fashion, beauty, small appliances, baby, pet, healthcare. Not the full Amazon catalog.</li>
+    <li><strong>Hyper-geo-fenced Buy Box</strong> — winning the Amazon Now Buy Box requires inventory in the neighborhood MFC, not the city FC. The "national Buy Box" is dead in this model.</li>
+    <li><strong>Direct sourcing from 16,000+ farmers</strong> for fresh produce — Amazon's pitch on quality.</li>
+    <li>Adding ~2 new dark stores per day (April 2026 pace).</li>
+  </ul>
+
+  <h3>Geography</h3>
+  <div class="city-grid">
+    <span class="city tier1">Bengaluru (launched)</span>
+    <span class="city tier1">Delhi NCR (active)</span>
+    <span class="city tier1">Mumbai (active)</span>
+    <span class="city">Pune (planned)</span>
+    <span class="city">Hyderabad (planned)</span>
+    <span class="city">Chennai (planned)</span>
+    <span class="city">Kolkata (planned)</span>
+    <span class="city tier2">Jaipur (planned)</span>
+    <span class="city tier2">Lucknow (planned)</span>
+    <span class="city tier2">Kanpur (planned)</span>
+    <span class="city tier2">Chandigarh (planned)</span>
+    <span class="city tier2">Ahmedabad (planned)</span>
+    <span class="city tier2">Meerut (planned)</span>
+    <span class="city tier2">Mysuru (planned)</span>
+    <span class="city tier2">Panipat (planned)</span>
+    <span class="city tier2">Kochi (planned)</span>
+    <span class="city tier2">Amritsar (planned)</span>
+    <span class="city tier2">Mangaluru (planned)</span>
+    <span class="city tier2">Visakhapatnam (planned)</span>
+    <span class="city tier2">+82 more by EoY26</span>
+  </div>
+
+  <h3>What it means for Country Delight on Amazon Now</h3>
+  <div class="do-dont">
+    <div class="do">
+      <h4>Do</h4>
+      <ul>
+        <li>Onboard <strong>now</strong>, before Amazon's expansion catches your competitors flat-footed.</li>
+        <li>Use existing <strong>Amazon SPN</strong> agency relationships if CD has them — same backend.</li>
+        <li>Optimise <strong>SKU placement at MFC level</strong>, not warehouse level — that's where the Buy Box lives.</li>
+        <li>Lean into Amazon Prime cross-sell as it rolls into Now.</li>
+      </ul>
+    </div>
+    <div class="dont">
+      <h4>Don't</h4>
+      <ul>
+        <li>Don't treat Now like Amazon Fresh — totally different fulfilment model.</li>
+        <li>Don't bank on national pricing — pin-code Buy Box requires localised pricing strategy.</li>
+        <li>Don't over-invest until catchment density justifies it (still ~3 cities truly active).</li>
+        <li>Don't ignore Amazon's data leverage — your competitor's metrics inform their Now strategy.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============= 09 COMPARISON ============= -->
+<section class="section" id="compare">
+  <div class="sec-num">§ 09 / 22</div>
+  <div class="kicker"><span class="dot"></span>Platform Deep-Dive · Section 09</div>
+  <h2 class="section-title">Cross-platform <em>comparison.</em></h2>
+
+  <h3>One-page snapshot</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Dimension</th><th>Blinkit</th><th>Zepto</th><th>Instamart</th><th>Minutes</th><th>Now</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Owner</strong></td><td>Eternal (Zomato)</td><td>Independent</td><td>Swiggy Ltd</td><td>Walmart</td><td>Amazon</td></tr>
+      <tr><td><strong>Profit position</strong></td><td>EBITDA+ at cluster</td><td>Burning, growing</td><td>Targeting CM B/E Jun '26</td><td>Subsidised by parent</td><td>Subsidised by parent</td></tr>
+      <tr><td><strong>Strategy</strong></td><td>Metro density</td><td>Premium urban depth</td><td>Geographic spread</td><td>Tier 2/3 + e-comm DNA</td><td>Resource heavy, late mover</td></tr>
+      <tr><td><strong>1P share</strong></td><td>~90%</td><td>Hybrid + PODS</td><td>Marketplace-heavy</td><td>Hybrid</td><td>Amazon-funded</td></tr>
+      <tr><td><strong>Onboarding speed</strong></td><td>2–3 weeks (Seller Hub)</td><td>4–8 weeks</td><td>4–6 weeks</td><td>4–6 weeks</td><td>4–8 weeks (SPN-aided)</td></tr>
+      <tr><td><strong>Self-serve maturity</strong></td><td>Best (Seller Hub)</td><td>Limited</td><td>Vendor portal</td><td>Limited</td><td>Seller Central-style</td></tr>
+      <tr><td><strong>Best ad format</strong></td><td>Product Booster</td><td>Swap & Save</td><td>Sponsored search + sample</td><td>Co-funded discounts</td><td>Sponsored Products</td></tr>
+      <tr><td><strong>Best for CD</strong></td><td>Scale + density</td><td>Premium impulse</td><td>Geographic reach</td><td>Tier 2/3 brand build</td><td>Future-proofing</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Strategic budget allocation suggestion (illustrative, not prescriptive)</h3>
+  <p>For a quick-commerce-only marketing budget of 100 units, a balanced first-year split for CD might look like:</p>
+  <div class="bar-chart">
+    <div class="bar-row"><div class="name">Blinkit</div><div class="bar-track"><div class="bar-fill" style="width:40%">40</div></div><div class="val">40 units</div></div>
+    <div class="bar-row"><div class="name">Zepto</div><div class="bar-track"><div class="bar-fill" style="width:25%">25</div></div><div class="val">25 units</div></div>
+    <div class="bar-row"><div class="name">Instamart</div><div class="bar-track"><div class="bar-fill" style="width:20%">20</div></div><div class="val">20 units</div></div>
+    <div class="bar-row"><div class="name">Flipkart Minutes</div><div class="bar-track"><div class="bar-fill" style="width:10%">10</div></div><div class="val">10 units</div></div>
+    <div class="bar-row"><div class="name">Amazon Now</div><div class="bar-track"><div class="bar-fill" style="width:5%">5</div></div><div class="val">5 units</div></div>
+  </div>
+  <p style="font-size:12.5px;color:var(--soft);margin-top:-6px"><em>Adjust based on CD's existing geographic strength, dairy ROAS data, and quarterly contribution-margin review.</em></p>
+
+  <h3>Where each platform actually beats the others</h3>
+  <ul>
+    <li><strong>Blinkit wins on:</strong> daily order volume, AOV, ad revenue maturity, dark store density in metros, self-serve tooling.</li>
+    <li><strong>Zepto wins on:</strong> per-store throughput, urban premium customer quality, novel ad formats (Swap & Save), category innovation (Café, Pharmacy).</li>
+    <li><strong>Instamart wins on:</strong> geographic breadth, food ecosystem cross-sell (Swiggy One), tier 2/3 early traction, megapod assortment depth.</li>
+    <li><strong>Flipkart Minutes wins on:</strong> tier 2/3 reach, Walmart subsidy, e-commerce cross-pollination, IPO-fueled aggression.</li>
+    <li><strong>Amazon Now wins on:</strong> long-term resource depth, Prime ecosystem, supply chain expertise, future Buy Box dominance.</li>
+  </ul>
+</section>
+
+
+<!-- ============= 10 LISTING & ONBOARDING ============= -->
+<section class="section" id="listing">
+  <div class="sec-num">§ 10 / 22</div>
+  <div class="kicker"><span class="dot"></span>Operations · Section 10</div>
+  <h2 class="section-title">Listing & <em>onboarding.</em></h2>
+  <p class="lede">The unglamorous, high-leverage paperwork that gates everything else. Get this wrong and no marketing money saves you.</p>
+
+  <h3>Documents required (universal across platforms)</h3>
+  <ul>
+    <li><strong>GSTIN</strong> — directly verified with government portal, no workarounds. Plus separate <strong>APOB (Additional Place of Business)</strong> registrations per state.</li>
+    <li><strong>FSSAI license</strong> — non-negotiable for dairy.</li>
+    <li><strong>PAN of legal entity + directors</strong></li>
+    <li><strong>Trademark registration</strong> (or in-process certificate) for branded SKUs</li>
+    <li><strong>Bank account & cancelled cheque</strong></li>
+    <li><strong>Trade license + commercial address proof</strong></li>
+    <li><strong>Product images</strong> — minimum 1000×1000 px, white background, multiple angles</li>
+    <li><strong>Barcodes (EAN/UPC)</strong> per SKU</li>
+    <li><strong>Nutritional info, ingredients, MRP</strong> on packs (FSSAI-compliant)</li>
+    <li><strong>Cold chain compliance certificate</strong> for dairy SKUs</li>
+  </ul>
+
+  <h3>Listing optimisation — the universal rules</h3>
+  <h4>Title</h4>
+  <p>Format: <code>[Brand] [Product Type] [Variant] [Pack Size]</code>. Example: "Country Delight Toned Milk Daily Fresh 500ml". Don't be cute. Customers are searching, not browsing.</p>
+  <h4>Images</h4>
+  <p>1000×1000 px minimum. White background for primary. Lifestyle shot for #2. Pack-back for ingredients. Quality matters — Q-commerce thumbnails are tiny; clarity wins.</p>
+  <h4>Description</h4>
+  <p>Lead with the differentiator (DRDO-tested, no preservatives, farm-to-door in 36 hours). Then ingredients, usage, storage. Keep under 300 words.</p>
+  <h4>Pricing</h4>
+  <p>Always research competitor pricing in the same catchment before listing. Same SKU may need different prices on Blinkit vs. Zepto vs. Minutes.</p>
+
+  <h3>The six-step onboarding workflow</h3>
+  <ol>
+    <li><strong>Account application</strong> — submit on platform portal (Blinkit Seller Hub, Zepto Brand Onboarding form, Swiggy Vendor portal, Flipkart Marketplace, Amazon Seller Central).</li>
+    <li><strong>Document verification</strong> — 1–2 weeks. 70% of first applications get rejected for incomplete docs. Have everything ready upfront.</li>
+    <li><strong>Category Manager (CM) assignment</strong> — your single POC. Negotiate trading terms, margins, launch cities, RTV (Return to Vendor) policy, ad commitments.</li>
+    <li><strong>NPI (New Product Introduction)</strong> — submit catalogue, images, pricing, barcodes, FSSAI. Approval triggers PO.</li>
+    <li><strong>Inventory dispatch</strong> — to mother warehouse first, then platform allocates to dark stores per Daily Run Rate forecast.</li>
+    <li><strong>Go-live + ad activation</strong> — products visible to customers; deploy Day-1 Product Booster campaigns to drive early velocity.</li>
+  </ol>
+
+  <h3>Pre-launch checklist</h3>
+  <ul class="checklist">
+    <li onclick="this.classList.toggle('done')">All FSSAI, GST, APOB licenses ready and digitally available</li>
+    <li onclick="this.classList.toggle('done')">Bank account + cancelled cheque image ready</li>
+    <li onclick="this.classList.toggle('done')">Barcodes assigned per SKU (printed on packs)</li>
+    <li onclick="this.classList.toggle('done')">All 5 image variants per SKU shot at 1000×1000 px+</li>
+    <li onclick="this.classList.toggle('done')">SKU list locked with MRP, weight, dimensions, shelf life</li>
+    <li onclick="this.classList.toggle('done')">Competitor pricing analysis per platform per city</li>
+    <li onclick="this.classList.toggle('done')">Trading terms negotiated and signed with each CM</li>
+    <li onclick="this.classList.toggle('done')">Cold chain partner identified for dairy dispatch</li>
+    <li onclick="this.classList.toggle('done')">First PO inventory ready at mother warehouse</li>
+    <li onclick="this.classList.toggle('done')">Ad budget allocated and ad credits topped up</li>
+    <li onclick="this.classList.toggle('done')">Daily Run Rate (DRR) tracker dashboard built</li>
+    <li onclick="this.classList.toggle('done')">Internal escalation matrix for stockouts agreed</li>
+  </ul>
+  <p style="font-size:12.5px;color:var(--soft)"><em>Click each row to mark complete. Resets on page refresh.</em></p>
+</section>
+
+
+<!-- ============= 11 FILL RATE ============= -->
+<section class="section" id="fillrate">
+  <div class="sec-num">§ 11 / 22</div>
+  <div class="kicker"><span class="dot"></span>Operations · Section 11</div>
+  <h2 class="section-title">Fill rate, inventory, <em>and the silent killers.</em></h2>
+  <p class="lede">Most brands lose money on Q-commerce not because their product is wrong but because their inventory math is wrong. Three numbers matter most.</p>
+
+  <h3>The three operational metrics that decide everything</h3>
+
+  <div class="defn">
+    <div class="term">1. Fill Rate</div>
+    <p>% of times your product is in stock when a customer in that catchment can order it. Below 95–98%, the platform's algorithm starts demoting your search rank. Below 90%, your SKU gets delisted in that catchment. Track this <strong>per SKU per dark store per day</strong>. There is no other way.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term">2. OTIF (On-Time-In-Full)</div>
+    <p>% of POs you fulfil on time and in the exact quantity asked. Major component of Instamart's Vendor Score. Below 85% and you face PO volume cuts; below 75% and you face delisting.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term">3. DRR (Daily Run Rate)</div>
+    <p>Units sold per day per SKU per dark store. Your forecasting north star. Build a dashboard that updates every morning. Tells you which SKUs to push, which cities to prioritise, where to allocate ad spend.</p>
+  </div>
+
+  <h3>The silent margin killers</h3>
+  <ol>
+    <li><strong>Storage cost</strong> — ₹1/unit/day on Blinkit. For 1,000 SKU-units sitting 30 days = ₹30,000. Sounds small, but on perishable dairy with low velocity it's a death spiral.</li>
+    <li><strong>RTV (Return to Vendor)</strong> — expired/unsold inventory comes back to you, freight at your cost. Negotiate RTV terms aggressively in onboarding.</li>
+    <li><strong>Inwarding fee</strong> — ₹5/unit just to receive at the dark store. 10,000 units inwarded monthly = ₹50K.</li>
+    <li><strong>Listing fee per state</strong> — ₹25K per SKU per state. Multiply across 10 SKUs × 5 states × 5 platforms and the math gets real.</li>
+    <li><strong>Discount sharing</strong> — when platform runs a "20% off all dairy" promo, you may share 50–100% of the discount cost.</li>
+    <li><strong>Ad credits expiring</strong> — many platforms refund listing fees as ad credits with 6–12 month expiry.</li>
+  </ol>
+
+  <h3>Repeatability — the prior question to "should we list?"</h3>
+  <p>Before launching any SKU, ask: <strong>does this product genuinely fit Q-commerce?</strong> The litmus test is repeatability — how often does a customer truly need this? Daily essentials (milk, curd, paneer, bread) score high. Specialty items (artisanal cheese, organic ghee gift packs) score low.</p>
+  <div class="warn">For Country Delight, dairy passes the repeatability test trivially. The harder question is <strong>which CD SKUs match the impulse-pack-size mental model</strong> Q-commerce customers have. 200ml impulse milk packs may outperform 1L subscription pouches even with worse unit economics.</div>
+</section>
+
+
+<!-- ============= 12 UNIT ECONOMICS ============= -->
+<section class="section" id="unit">
+  <div class="sec-num">§ 12 / 22</div>
+  <div class="kicker"><span class="dot"></span>Operations · Section 12</div>
+  <h2 class="section-title">Unit economics, <em>broken down.</em></h2>
+  <p class="lede">If you can't model the P&L of a single dark store of CD product on Blinkit, you can't have an opinion about your channel strategy. Here's the math, simplified.</p>
+
+  <h3>Worked example — Country Delight Toned Milk 500ml on Blinkit, Bengaluru</h3>
+  <p>Assume MRP ₹40, ex-platform price (CD's cost to Blinkit) ₹30. Average velocity in a Koramangala dark store: 80 units/day.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Line item</th><th>Per unit</th><th>Per day (80 units)</th></tr></thead>
+    <tbody>
+      <tr><td>Net sales to CD (after Blinkit margin)</td><td>₹30.00</td><td>₹2,400</td></tr>
+      <tr><td>Less: COGS (incl. cold chain to dark store)</td><td>(₹16.00)</td><td>(₹1,280)</td></tr>
+      <tr><td><strong>Gross margin</strong></td><td><strong>₹14.00 (47%)</strong></td><td><strong>₹1,120</strong></td></tr>
+      <tr><td>Less: Inwarding fee (₹5/unit)</td><td>(₹5.00)</td><td>(₹400)</td></tr>
+      <tr><td>Less: Storage fee (assume 2-day avg holding × ₹1)</td><td>(₹2.00)</td><td>(₹160)</td></tr>
+      <tr><td>Less: Allocated listing fee (₹25K / 6 months / 30 days / 80)</td><td>(₹1.74)</td><td>(₹139)</td></tr>
+      <tr><td>Less: Ad spend (assume 12% of net sales)</td><td>(₹3.60)</td><td>(₹288)</td></tr>
+      <tr><td>Less: Allocated brand & overheads (assume 8%)</td><td>(₹2.40)</td><td>(₹192)</td></tr>
+      <tr><td><strong>Contribution margin per unit</strong></td><td style="color:var(--accent-2)"><strong>(₹0.74)</strong></td><td style="color:var(--accent-2)"><strong>(₹59)</strong></td></tr>
+    </tbody>
+  </table></div>
+  <p style="font-size:12.5px;color:var(--soft)"><em>Illustrative numbers. Real CD numbers will differ. The point is the structure of the calculation.</em></p>
+
+  <p><strong>The model says:</strong> at this velocity and price, this SKU loses ~₹0.74 per unit on a contribution-margin basis. To turn it positive, you need at least one of:</p>
+  <ul>
+    <li><strong>Higher velocity</strong> — at 150 units/day, allocated fixed costs per unit drop sharply</li>
+    <li><strong>Bundle into a larger basket</strong> — if the CD milk pulls a paneer + curd + bread into the basket (₹400 AOV vs ₹40), platform may lower take rate</li>
+    <li><strong>Premium SKU mix</strong> — pivot share of basket toward higher-MRP SKUs (ghee, cheese, A2 milk)</li>
+    <li><strong>Lower ad % over time</strong> — once organic rank stabilises, ad % can drop from 12% to 4–5%</li>
+    <li><strong>Negotiate lower commission</strong> — once velocity is proven, CMs will renegotiate</li>
+  </ul>
+
+  <h3>Why brands burn quietly</h3>
+  <ul>
+    <li>The dashboard shows healthy GMV; the storage invoice eats it</li>
+    <li>Ad credits run out on Day 60; organic rank wasn't built; orders crash</li>
+    <li>Fill rate dips when forecasting fails; algorithm demotes; recovery takes weeks</li>
+    <li>RTV freight compounds; expired stock writes off margin retrospectively</li>
+  </ul>
+  <p>Build your own contribution-margin model in Excel before you spend rupee one on advertising. Update it monthly.</p>
+</section>
+
+
+<!-- ============= 13 ADVERTISING ============= -->
+<section class="section" id="advertising">
+  <div class="sec-num">§ 13 / 22</div>
+  <div class="kicker"><span class="dot"></span>Marketing & Growth · Section 13</div>
+  <h2 class="section-title">Q-commerce <em>advertising.</em></h2>
+  <p class="lede">Quick commerce ad inventory is not display. It's not search. It's something new — a pre-purchase intent surface where users are seconds from clicking buy.</p>
+
+  <h3>Why Q-commerce ads are different from anything else</h3>
+  <div class="callout">
+    On most digital surfaces you're interrupting someone or hoping to catch them at the right moment. On a Q-commerce app, the moment already exists — the user is solving a need. You're not building desire. You're meeting it halfway.
+    <cite>The Q-Commerce ad insight</cite>
+  </div>
+
+  <h3>Ad formats — the universal taxonomy</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Format</th><th>Where it appears</th><th>Best for</th><th>Available on</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Search results ad</strong></td><td>Top of search results</td><td>Direct conversion, intent capture</td><td>All</td></tr>
+      <tr><td><strong>Category page ad</strong></td><td>Top of category browse</td><td>Discovery, share-of-shelf</td><td>All</td></tr>
+      <tr><td><strong>Homepage banner</strong></td><td>Hero slot on app open</td><td>New launches, big offers</td><td>All</td></tr>
+      <tr><td><strong>Product Detail Page</strong></td><td>Below related items</td><td>Cross-sell, upsell</td><td>Blinkit, Zepto, Amazon Now</td></tr>
+      <tr><td><strong>Recommendation slot</strong></td><td>"You may also like"</td><td>Basket-builder</td><td>All</td></tr>
+      <tr><td><strong>Swap & Save</strong></td><td>Cart, when competitor added</td><td>Direct head-to-head conquest</td><td>Zepto only</td></tr>
+      <tr><td><strong>Sample dispatch</strong></td><td>Free sample with order</td><td>New product trial</td><td>Instamart, BB Now</td></tr>
+      <tr><td><strong>Coupon co-funded</strong></td><td>Discount visible at PDP/cart</td><td>Velocity push for new SKU</td><td>All (cost-shared)</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>The campaign playbook</h3>
+  <ol>
+    <li><strong>Pre-launch — keyword research.</strong> Use Blinkit Seller Hub data (free) to identify the 2–3 highest-opportunity keywords for each SKU. "Toned milk", "milk 500ml", "paneer fresh" — match the actual search query, not the product name.</li>
+    <li><strong>Day 1 — Product Booster.</strong> Deploy ad campaign on launch day mapped to top keywords. Goal: drive enough early velocity to escape Trial level.</li>
+    <li><strong>Days 1–30 — capture share-of-shelf.</strong> Run search ads + category ads + recommendation slots simultaneously. Watch CPI and conversion rate.</li>
+    <li><strong>Day 30+ — optimise toward organic.</strong> Once organic rank improves, ad spend per unit should drop. If it doesn't, you have a structural problem.</li>
+    <li><strong>Day 60+ — defend and expand.</strong> Defend top keywords; expand to long-tail. Test banner ads for new SKUs.</li>
+  </ol>
+
+  <h3>The ROAS reality check</h3>
+  <p>Healthy Q-commerce ROAS for FMCG/dairy in 2026:</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Stage</th><th>Target ROAS</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Launch (Day 0–30)</td><td>1.5–2.5×</td><td>Acceptable to lose money to seed velocity</td></tr>
+      <tr><td>Ramp (Day 30–90)</td><td>2.5–4×</td><td>Should be improving each week</td></tr>
+      <tr><td>Mature SKU</td><td>4–6×</td><td>If below, the ad is propping up bad organic rank</td></tr>
+      <tr><td>Defensive (incumbent)</td><td>6×+</td><td>You're protecting share, not buying it</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Common ad mistakes (avoid these)</h3>
+  <ul>
+    <li>Spending equally across all keywords instead of concentrating on top 3</li>
+    <li>Bidding on competitor brand names without a clear Swap-and-Save logic — wastes spend</li>
+    <li>Running banner ads before category ads — banners are awareness, not conversion</li>
+    <li>Forgetting to pause campaigns when fill rate drops below 90% — you're paying to drive customers to "out of stock"</li>
+    <li>Treating each platform's ad system as fungible — they reward different signals</li>
+    <li>Ignoring the ad-credit refund cycle — burning cash you didn't need to burn</li>
+  </ul>
+</section>
+
+
+<!-- ============= 14 BRAND ============= -->
+<section class="section" id="brand">
+  <div class="sec-num">§ 14 / 22</div>
+  <div class="kicker"><span class="dot"></span>Marketing & Growth · Section 14</div>
+  <h2 class="section-title">Brand & positioning <em>on a 2-second shelf.</em></h2>
+  <p class="lede">A Q-commerce app gives you a 60×60 pixel thumbnail and 4 words of title to communicate everything Country Delight stands for. This is the brand challenge.</p>
+
+  <h3>The core positioning question for CD on Q-commerce</h3>
+  <p>Country Delight's offline brand is built on long-form trust narrative — DRDO testing, farmer videos, malai thickness comparisons. None of that fits in a 60-pixel thumbnail. So how does CD's premium-purity positioning translate to Q-commerce?</p>
+
+  <h3>Three positioning levers you control on-platform</h3>
+  <ol>
+    <li><strong>Pack design.</strong> Every pixel of the front of pack is your billboard. Make sure CD's signature visual identity (logo lockup, "Just Milk, Nothing Else" tagline, colour) is legible at 60×60.</li>
+    <li><strong>Search title structure.</strong> "Country Delight Farm-Tested Toned Milk 500ml" includes the trust cue. "CD Toned Milk 500ml" doesn't.</li>
+    <li><strong>Banner creative.</strong> Where you have premium ad slots, use them to land the brand story — DRDO mention, farmer story, test-result imagery — that the small thumbnail can't.</li>
+  </ol>
+
+  <h3>The pricing-positioning trap</h3>
+  <p>CD's brand is built on premium pricing. Q-commerce is built on aggressive discounts. A 30% discount banner on CD milk does two things at once: (a) drives short-term velocity, (b) tells customers CD is just another commodity. <strong>Be deliberate.</strong> Use co-funded discounts for new-customer acquisition, then return to MRP. Never become "the discounted dairy" in the customer's mental map.</p>
+
+  <div class="callout">
+    The brand on a Q-commerce shelf is the sum of: pack design + search rank + price point + ratings + reviews. Manage all five. Most brands manage one.
+    <cite>Brand operations checklist</cite>
+  </div>
+
+  <h3>The reviews moat</h3>
+  <p>Q-commerce reviews are short, frequent, and disproportionately influential. A 4.7+ rating with 500+ reviews is a permanent share-of-shelf advantage. Build a programme:</p>
+  <ul>
+    <li>Post-purchase nudges via WhatsApp or email asking for reviews</li>
+    <li>Rapid-response policy for 1-2 star reviews — reply within 24 hours, escalate quality issues</li>
+    <li>Curate UGC — repost customer review content on CD's own social</li>
+    <li>Track review velocity per SKU per platform — dipping reviews predict declining rank</li>
+  </ul>
+
+  <h3>The Amul shelf-mirror problem</h3>
+  <p>Amul lists ~16 milk variants on Blinkit, occupying default search positions. CD has to be in the same shelf without becoming "Amul, but more expensive". Strategies:</p>
+  <ul>
+    <li>Lead with <strong>different SKUs</strong> Amul doesn't dominate (A2 milk, smoothies, premium ghee)</li>
+    <li>Use <strong>Swap & Save on Zepto</strong> to make the head-to-head comparison explicit on price-quality</li>
+    <li>Create CD-only category pages via banner ads — escape the head-to-head shelf</li>
+    <li>Compete on <strong>traceability badges</strong> — "Tested at farm", "Pasteurised today", "DRDO-tested" — visual cues that justify the premium</li>
+  </ul>
+</section>
+
+
+<!-- ============= 15 PERFORMANCE ============= -->
+<section class="section" id="performance">
+  <div class="sec-num">§ 15 / 22</div>
+  <div class="kicker"><span class="dot"></span>Marketing & Growth · Section 15</div>
+  <h2 class="section-title">Performance marketing <em>beyond the platforms.</em></h2>
+  <p class="lede">Q-commerce platform ads are one channel. CD's full performance stack also runs on Meta, Google, YouTube, WhatsApp, and increasingly CTV.</p>
+
+  <h3>The full-funnel view</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Funnel stage</th><th>Channel</th><th>Goal</th><th>Primary metric</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Awareness</strong></td><td>YouTube, CTV, OOH, Influencer</td><td>Drive Q-commerce search for "Country Delight"</td><td>Reach, Branded search lift</td></tr>
+      <tr><td><strong>Consideration</strong></td><td>Meta video, Influencer reels, Hotstar</td><td>Educate on purity, freshness</td><td>VTR, branded search uplift</td></tr>
+      <tr><td><strong>Discovery</strong></td><td>Q-comm category & banner ads</td><td>Show up in Q-comm shelf for category</td><td>Impressions, CTR, share-of-shelf</td></tr>
+      <tr><td><strong>Conversion</strong></td><td>Q-comm Search ads, Swap & Save</td><td>Direct sale</td><td>ROAS, Conv rate</td></tr>
+      <tr><td><strong>Retention</strong></td><td>WhatsApp, push, email, app re-engagement</td><td>Repeat order in 7/30 days</td><td>Repeat rate, LTV</td></tr>
+      <tr><td><strong>Subscription convert</strong></td><td>CD app onboarding, in-cart messaging</td><td>Convert Q-comm buyer to CD subscriber</td><td>Subscriber CAC, Subscription rate</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>The strategic asset CD holds that competitors don't</h3>
+  <p>Country Delight has its own subscription app with millions of users. That's a <strong>first-party data asset</strong> that brand-side teams on Blinkit/Zepto would kill for. Two compounding plays:</p>
+  <ol>
+    <li><strong>Q-commerce → Subscription funnel.</strong> Use Q-commerce as a low-friction first trial; convert to subscription via in-pack inserts, post-purchase nudges, app push.</li>
+    <li><strong>Subscription → Q-commerce defence.</strong> Use CD app data (geography, frequency, basket) to plan which SKUs to prioritise on which Q-comm platforms in which catchments. CD has demand intelligence no platform has.</li>
+  </ol>
+
+  <h3>The attribution mess (and how to live with it)</h3>
+  <p>You will spend months trying to figure out whether Meta ads drove Blinkit conversions. You will fail. The honest framework:</p>
+  <ul>
+    <li><strong>Last-click on Q-commerce platform ads</strong> — clean, trustable, the only fully-attributable layer</li>
+    <li><strong>Branded search lift on Q-commerce</strong> — best proxy for upper-funnel impact of Meta/YouTube</li>
+    <li><strong>Geo-holdout testing</strong> — turn off upper-funnel in 2 cities, run normal in matched 2 cities; measure delta</li>
+    <li><strong>MMM (Marketing Mix Modeling)</strong> — annual exercise, blunt instrument, but the only way to allocate across channels with real confidence</li>
+  </ul>
+
+  <div class="warn">Don't rely on platform-reported ROAS as gospel. Each platform credits itself for whatever it can. The truth is between MMM, geo-holdouts, and your own contribution-margin math.</div>
+</section>
+
+
+<!-- ============= 16 GROWTH ============= -->
+<section class="section" id="growth">
+  <div class="sec-num">§ 16 / 22</div>
+  <div class="kicker"><span class="dot"></span>Marketing & Growth · Section 16</div>
+  <h2 class="section-title">Growth frameworks <em>for the role.</em></h2>
+  <p class="lede">Frameworks worth committing to muscle memory. Each is general; the value is in the application to CD's Q-commerce context.</p>
+
+  <h3>Framework 1 — North Star Metric</h3>
+  <p>Pick the single metric that, if it grows, almost everything else grows with it. For CD on Q-commerce, candidates:</p>
+  <ul>
+    <li><strong>Weekly Active Buyers</strong> across all five Q-commerce platforms (volume-led)</li>
+    <li><strong>Unique buyers/dark-store/week</strong> (depth-led, more honest about market penetration)</li>
+    <li><strong>4-week repeat order rate</strong> (retention-led, predictive of LTV)</li>
+  </ul>
+  <p>Pick one, commit, build the rest of the dashboard around it.</p>
+
+  <h3>Framework 2 — AARRR (Pirate Metrics)</h3>
+  <ol>
+    <li><strong>Acquisition.</strong> A new buyer's first CD order on any Q-comm platform.</li>
+    <li><strong>Activation.</strong> Order is delivered without quality issues, fill rate met, customer rates 4+ stars.</li>
+    <li><strong>Retention.</strong> Repeat purchase within 30 days (CD's habit-forming category makes this realistic).</li>
+    <li><strong>Referral.</strong> Customer leaves a 5-star review or refers a friend (track via review velocity, NPS).</li>
+    <li><strong>Revenue.</strong> Average revenue per buyer per month grows quarter-on-quarter.</li>
+  </ol>
+
+  <h3>Framework 3 — Jobs To Be Done (JTBD)</h3>
+  <p>CD on Q-commerce is "hired" for different jobs in different moments. Map them:</p>
+  <ul>
+    <li><strong>Sunday morning emergency:</strong> "I ran out of milk and need it now" → 200ml impulse pack wins</li>
+    <li><strong>Weekday 7 PM cooking:</strong> "I need paneer for dinner, can't go to store" → 200g paneer</li>
+    <li><strong>Weekend stock-up:</strong> "Let me try the premium milk I've heard about" → 1L A2 cow milk</li>
+    <li><strong>Special occasion:</strong> "Need shrikhand for puja tomorrow" → desserts, ghee gift packs</li>
+  </ul>
+  <p>Each job needs different SKUs, different price-points, different shelf positioning. Don't confuse them.</p>
+
+  <h3>Framework 4 — RICE prioritisation</h3>
+  <p>For every growth experiment, score on Reach × Impact × Confidence ÷ Effort.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Experiment</th><th>Reach</th><th>Impact</th><th>Confidence</th><th>Effort</th><th>RICE</th></tr></thead>
+    <tbody>
+      <tr><td>Run Swap & Save vs Amul on Zepto Mumbai</td><td>500K</td><td>Medium</td><td>80%</td><td>Low</td><td>High</td></tr>
+      <tr><td>Launch new A2 milk SKU on Blinkit Bengaluru</td><td>200K</td><td>High</td><td>60%</td><td>Medium</td><td>Medium-High</td></tr>
+      <tr><td>Onboard to Amazon Now Delhi</td><td>50K</td><td>Medium</td><td>40%</td><td>High</td><td>Low</td></tr>
+    </tbody>
+  </table></div>
+  <p>Score everything. Pick top 3 per quarter. Ignore the rest.</p>
+
+  <h3>Framework 5 — The Growth Loop (vs. the Funnel)</h3>
+  <p>Funnels deplete; loops compound. The CD Q-commerce growth loop:</p>
+  <p>Customer orders CD on Blinkit → Has good experience → Leaves 5-star review + WhatsApp share → Drives organic search rank up → Drives more first-time orders → Each of which is a new candidate to convert to CD app subscription → Subscription customer LTV funds the next month's Blinkit ad budget.</p>
+  <p><strong>Optimise the loop, not the steps.</strong> Find the single weakest link each month and fix it. Don't chase 5 things at once.</p>
+</section>
+
+
+<!-- ============= 17 GEOGRAPHY ============= -->
+<section class="section" id="geo">
+  <div class="sec-num">§ 17 / 22</div>
+  <div class="kicker"><span class="dot"></span>Marketing & Growth · Section 17</div>
+  <h2 class="section-title">Geography analysis <em>as a discipline.</em></h2>
+  <p class="lede">Q-commerce is not a national business. It's hundreds of micro-markets stitched together. The brand teams that win are the ones that treat geography as a primary axis of analysis, not an afterthought.</p>
+
+  <h3>The hierarchy of geographic resolution</h3>
+  <ol>
+    <li><strong>Country</strong> — useful only for boardroom narrative</li>
+    <li><strong>Region</strong> (West/North/South/East) — useful for media buying</li>
+    <li><strong>City</strong> — useful for platform negotiation, ad budget allocation</li>
+    <li><strong>Catchment / Cluster</strong> (e.g., "South Bangalore", "North Mumbai") — useful for competitive analysis</li>
+    <li><strong>Pin code</strong> — useful for fill-rate management, dark store-level decisions</li>
+    <li><strong>Dark store</strong> — operational truth. Final decision unit.</li>
+  </ol>
+  <p>Most brands report at city level. Best-in-class report at catchment + pin-code level.</p>
+
+  <h3>The four-quadrant geography classifier</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th></th><th>High CD penetration</th><th>Low CD penetration</th></tr></thead>
+    <tbody>
+      <tr><td><strong>High Q-commerce maturity</strong></td><td><strong>HARVEST</strong> — defend share, optimize unit economics, push premium SKUs (e.g., Delhi NCR, Bengaluru)</td><td><strong>ATTACK</strong> — invest in ads, listings, sampling. Highest growth ceiling. (e.g., Mumbai, Pune for CD)</td></tr>
+      <tr><td><strong>Low Q-commerce maturity</strong></td><td><strong>SEED + WAIT</strong> — Q-commerce will come; protect subscription LTV in interim (e.g., CD's tier-2 strongholds)</td><td><strong>IGNORE</strong> — neither channel ready. Don't overinvest. (e.g., most tier-3 cities for now)</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Citywise CD-on-Q-commerce diagnostic template</h3>
+  <p>Build this dashboard for every city CD operates in. Update monthly.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>City</th><th>CD subs</th><th>Q-comm dark stores (all platforms)</th><th>CD avg fill rate</th><th>Top 3 SKUs</th><th>Repeat rate</th><th>ROAS</th><th>Quadrant</th></tr></thead>
+    <tbody>
+      <tr><td>Delhi NCR</td><td>High</td><td>~700+</td><td>?</td><td>Toned milk, paneer, curd</td><td>?</td><td>?</td><td>Harvest</td></tr>
+      <tr><td>Bengaluru</td><td>High</td><td>~500+</td><td>?</td><td>?</td><td>?</td><td>?</td><td>Harvest</td></tr>
+      <tr><td>Mumbai</td><td>Medium</td><td>~600+</td><td>?</td><td>?</td><td>?</td><td>?</td><td>Attack</td></tr>
+      <tr><td>Hyderabad</td><td>High</td><td>~300+</td><td>?</td><td>?</td><td>?</td><td>?</td><td>Harvest</td></tr>
+      <tr><td>Pune</td><td>Medium</td><td>~250+</td><td>?</td><td>?</td><td>?</td><td>?</td><td>Attack</td></tr>
+      <tr><td>Chennai</td><td>Medium</td><td>~200+</td><td>?</td><td>?</td><td>?</td><td>?</td><td>Attack</td></tr>
+      <tr><td>Kolkata</td><td>Low</td><td>~150+</td><td>?</td><td>?</td><td>?</td><td>?</td><td>Seed/wait</td></tr>
+      <tr><td>Jaipur</td><td>Medium</td><td>~80</td><td>?</td><td>?</td><td>?</td><td>?</td><td>Attack</td></tr>
+      <tr><td>Lucknow</td><td>Low</td><td>~50</td><td>?</td><td>?</td><td>?</td><td>?</td><td>Seed/wait</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Three geographic data sources you should be pulling weekly</h3>
+  <ol>
+    <li><strong>Platform dashboards</strong> — Blinkit Seller Hub, Zepto vendor reports, Swiggy partner portal. Pin-code-level GMV and fill rate.</li>
+    <li><strong>CD subscription app data</strong> — first-party, gold standard. Tells you where your real customer base is.</li>
+    <li><strong>Third-party scrape data</strong> — services like 42signals, Datum Intelligence track competitor SKU presence by pin code on each platform. Subscribe.</li>
+  </ol>
+
+  <h3>The AOV by region pattern</h3>
+  <div class="bar-chart">
+    <div class="bar-row"><div class="name">Mumbai</div><div class="bar-track"><div class="bar-fill" style="width:90%">₹541</div></div><div class="val">₹541</div></div>
+    <div class="bar-row"><div class="name">Bengaluru</div><div class="bar-track"><div class="bar-fill" style="width:88%">₹530</div></div><div class="val">₹530</div></div>
+    <div class="bar-row"><div class="name">Ahmedabad</div><div class="bar-track"><div class="bar-fill" style="width:88%">₹529</div></div><div class="val">₹529</div></div>
+    <div class="bar-row"><div class="name">Hyderabad</div><div class="bar-track"><div class="bar-fill" style="width:85%">₹510</div></div><div class="val">₹510</div></div>
+    <div class="bar-row"><div class="name">Pune</div><div class="bar-track"><div class="bar-fill" style="width:80%">₹483</div></div><div class="val">₹483</div></div>
+    <div class="bar-row"><div class="name">Delhi NCR</div><div class="bar-track"><div class="bar-fill" style="width:82%">₹494</div></div><div class="val">₹494</div></div>
+    <div class="bar-row"><div class="name">Chennai</div><div class="bar-track"><div class="bar-fill" style="width:78%">₹475</div></div><div class="val">₹475</div></div>
+    <div class="bar-row"><div class="name">Kolkata</div><div class="bar-track"><div class="bar-fill" style="width:75%">₹450</div></div><div class="val">₹450</div></div>
+  </div>
+  <p style="font-size:12.5px;color:var(--soft);margin-top:-6px"><em>Source: Datum Intelligence Online Grocery Study 2024 (n=3,032). Treat as directional. Mumbai &gt; Bengaluru &gt; Ahmedabad on AOV is a stable ranking — driven by basket-mix, not just volume.</em></p>
+</section>
+
+
+<!-- ============= 18 ANALYTICS & KPIs ============= -->
+<section class="section" id="analytics">
+  <div class="sec-num">§ 18 / 22</div>
+  <div class="kicker"><span class="dot"></span>Marketing & Growth · Section 18</div>
+  <h2 class="section-title">Analytics, KPIs, <em>and the dashboard you should build.</em></h2>
+  <p class="lede">If you're tracking 50 metrics, you're tracking nothing. Pick the 12 that matter, automate them, and build the discipline of looking at them every Monday.</p>
+
+  <h3>The CD Quick Commerce KPI tree</h3>
+
+  <h4>Tier 1 — North Star (1 metric, look daily)</h4>
+  <ul>
+    <li><strong>Weekly Active Buyers across all Q-commerce platforms</strong></li>
+  </ul>
+
+  <h4>Tier 2 — Health (5 metrics, look weekly)</h4>
+  <ul>
+    <li><strong>GMV per platform</strong> — week-over-week growth</li>
+    <li><strong>Average Order Value</strong> per platform — trending up?</li>
+    <li><strong>4-week repeat order rate</strong> — sticking to CD or churning?</li>
+    <li><strong>Average fill rate</strong> across SKUs/platforms — operational red flag</li>
+    <li><strong>Contribution margin %</strong> — is the channel paying for itself?</li>
+  </ul>
+
+  <h4>Tier 3 — Growth Levers (12 metrics, look weekly/monthly)</h4>
+  <ul>
+    <li><strong>Share of voice / share of shelf</strong> per category per platform</li>
+    <li><strong>Search rank</strong> for top 10 keywords per platform</li>
+    <li><strong>ROAS</strong> per platform per ad format</li>
+    <li><strong>CAC</strong> on Q-commerce (vs. CAC on subscription app)</li>
+    <li><strong>Daily Run Rate</strong> per top 10 SKUs per platform</li>
+    <li><strong>Star rating + review velocity</strong> per SKU per platform</li>
+    <li><strong>Catchment penetration</strong> — % of pin codes where CD is in stock</li>
+    <li><strong>Subscription conversion rate</strong> from Q-commerce buyer</li>
+    <li><strong>Promo dependency ratio</strong> — % of orders made under discount</li>
+    <li><strong>OTIF / Vendor Score</strong> — operational health on Instamart</li>
+    <li><strong>Storage cost as % of GMV</strong> — silent killer</li>
+    <li><strong>Ad spend as % of GMV</strong> — should trend down for mature SKUs</li>
+  </ul>
+
+  <h3>The Monday dashboard ritual</h3>
+  <ol>
+    <li>Open dashboard 9 AM Monday. 30 minutes max.</li>
+    <li>Check North Star direction. Up, down, flat?</li>
+    <li>Scan five Tier 2 health metrics. Anything red?</li>
+    <li>Drill into the worst-performing platform/city. Why?</li>
+    <li>Identify <strong>one thing</strong> to fix this week. Communicate it to the team by 11 AM.</li>
+    <li>Don't try to fix five things. One.</li>
+  </ol>
+
+  <h3>Tools you'll actually use</h3>
+  <ul>
+    <li><strong>Excel / Google Sheets</strong> — 80% of your work. Don't apologise for it.</li>
+    <li><strong>Looker Studio / Power BI / Metabase</strong> — for dashboards once volumes justify it</li>
+    <li><strong>Platform native dashboards</strong> — Blinkit Seller Hub, Zepto Atom, Swiggy Vendor Insights, Flipkart Marketplace, Amazon Seller Central</li>
+    <li><strong>Third-party Q-commerce intelligence</strong> — 42signals, Datum Intelligence, GoKwik, PickQuick — for competitive scrapes</li>
+    <li><strong>MMM tools</strong> — Mass Analytics, Nielsen MMM, or in-house once spend justifies it</li>
+    <li><strong>SQL</strong> — yes, learn it. Even basic SELECT/GROUP BY unlocks everything</li>
+  </ul>
+
+  <div class="callout">
+    The brand that wins isn't the one with the most data. It's the one with the shortest cycle from data → decision → action. Make your dashboard fast, your meetings short, and your decisions reversible.
+    <cite>The analytics operating principle</cite>
+  </div>
+</section>
+
+
+<!-- ============= 19 PLAYBOOK ============= -->
+<section class="section" id="playbook">
+  <div class="sec-num">§ 19 / 22</div>
+  <div class="kicker"><span class="dot"></span>Toolkit · Section 19</div>
+  <h2 class="section-title">The 90-day <em>playbook.</em></h2>
+  <p class="lede">If you joined the role this week, here is what your first 90 days look like. Adjust to your own context, but use the structure.</p>
+
+  <h3>Days 1–30 — Learn</h3>
+  <ul class="checklist">
+    <li onclick="this.classList.toggle('done')">Read every section of this manual. Re-read sections 04–08.</li>
+    <li onclick="this.classList.toggle('done')">Order CD products from all 5 platforms in 3 different cities. Document the experience: app UX, search, delivery, packaging, post-purchase.</li>
+    <li onclick="this.classList.toggle('done')">Order competitor dairy (Amul, Mother Dairy, Akshayakalpa) from same platforms. Compare.</li>
+    <li onclick="this.classList.toggle('done')">Meet every internal stakeholder: supply chain, sales, finance, brand, product, app team.</li>
+    <li onclick="this.classList.toggle('done')">Get access to Blinkit Seller Hub, Zepto vendor portal, Swiggy partner, Flipkart, Amazon Seller Central.</li>
+    <li onclick="this.classList.toggle('done')">Pull last 6 months of GMV by platform by city by SKU. Build baseline.</li>
+    <li onclick="this.classList.toggle('done')">Map current ad spend by platform. Calculate blended ROAS.</li>
+    <li onclick="this.classList.toggle('done')">Identify CD's top 3 cities and bottom 3 cities on Q-commerce. Draft hypothesis why.</li>
+  </ul>
+
+  <h3>Days 31–60 — Diagnose</h3>
+  <ul class="checklist">
+    <li onclick="this.classList.toggle('done')">Build the contribution-margin model per top SKU per platform.</li>
+    <li onclick="this.classList.toggle('done')">Build the geographic 2×2 quadrant map for CD across all cities.</li>
+    <li onclick="this.classList.toggle('done')">Build the Monday dashboard with 12 KPIs.</li>
+    <li onclick="this.classList.toggle('done')">Identify your fill-rate emergency: top 5 SKU-city combos below 90%.</li>
+    <li onclick="this.classList.toggle('done')">Audit ad campaigns: which are losing money, which are propping up bad organic rank.</li>
+    <li onclick="this.classList.toggle('done')">Pick your North Star metric and commit publicly to a target.</li>
+    <li onclick="this.classList.toggle('done')">Identify three quick wins (e.g., fix one fill-rate issue, kill one losing ad campaign, launch one Swap & Save).</li>
+    <li onclick="this.classList.toggle('done')">Have one honest conversation with each platform's CM about CD's position and next-quarter plan.</li>
+  </ul>
+
+  <h3>Days 61–90 — Act</h3>
+  <ul class="checklist">
+    <li onclick="this.classList.toggle('done')">Launch the three quick wins. Measure impact week-over-week.</li>
+    <li onclick="this.classList.toggle('done')">Run one geo-holdout test on upper-funnel media to attribute Q-commerce conversions.</li>
+    <li onclick="this.classList.toggle('done')">Test one new SKU launch on a single platform with full Day-1 ad playbook.</li>
+    <li onclick="this.classList.toggle('done')">Test Q-commerce → Subscription conversion mechanic with in-pack inserts.</li>
+    <li onclick="this.classList.toggle('done')">Pilot one new platform expansion (e.g., onboard or scale up Amazon Now in Delhi).</li>
+    <li onclick="this.classList.toggle('done')">Build first quarterly business review deck. Present North Star + 3 wins + 3 problems to leadership.</li>
+    <li onclick="this.classList.toggle('done')">Write your 90-day → 180-day plan. Get sign-off on budget and headcount.</li>
+  </ul>
+
+  <h3>The discipline that compounds</h3>
+  <ul>
+    <li><strong>One experiment per week</strong> — no more, no less. Document hypothesis, test, result.</li>
+    <li><strong>One platform-CM conversation per fortnight</strong> — relationship matters more than email threads.</li>
+    <li><strong>One field visit per month</strong> — go to a Blinkit dark store, watch picking, watch a delivery rider leave. The model becomes physical.</li>
+    <li><strong>One competitor teardown per quarter</strong> — pick a player (Akshayakalpa, Amul, a private label), reverse-engineer their Q-commerce strategy.</li>
+  </ul>
+</section>
+
+
+<!-- ============= 20 GLOSSARY ============= -->
+<section class="section" id="glossary">
+  <div class="sec-num">§ 20 / 22</div>
+  <div class="kicker"><span class="dot"></span>Toolkit · Section 20</div>
+  <h2 class="section-title">Working <em>glossary.</em></h2>
+  <p class="lede">Acronyms and terms you will hear in every meeting. Skim, return when needed.</p>
+
+  <dl class="glossary">
+    <div class="gterm"><dt>1P / First-Party</dt><dd>Inventory owned by the platform itself. Platform sets price, controls stock.</dd></div>
+    <div class="gterm"><dt>3P / Third-Party</dt><dd>Marketplace model. Brand or distributor owns inventory; platform takes commission.</dd></div>
+    <div class="gterm"><dt>AOV</dt><dd>Average Order Value. Total ₹ value ÷ number of orders. Indian Q-comm avg ₹500–650.</dd></div>
+    <div class="gterm"><dt>APOB</dt><dd>Additional Place of Business. State-level GST registration required to sell in that state.</dd></div>
+    <div class="gterm"><dt>ASP</dt><dd>Average Selling Price per unit (different from AOV which is per basket).</dd></div>
+    <div class="gterm"><dt>Catchment</dt><dd>The geographic radius (typically 2 km in metros) a single dark store serves.</dd></div>
+    <div class="gterm"><dt>CM (Category Manager)</dt><dd>Your single POC at each platform. Negotiates terms, manages your account.</dd></div>
+    <div class="gterm"><dt>Contribution Margin</dt><dd>Revenue minus all variable costs (COGS, fulfilment, ads). The truer profit.</dd></div>
+    <div class="gterm"><dt>CPI / CPM</dt><dd>Cost per Impression / Cost per Mille (thousand impressions). Display ad pricing.</dd></div>
+    <div class="gterm"><dt>Dark Store</dt><dd>Closed-access micro-warehouse (1,500–4,000 sq ft) for picking-only fulfilment.</dd></div>
+    <div class="gterm"><dt>DRR (Daily Run Rate)</dt><dd>Units sold per day per SKU per dark store. Forecasting north star.</dd></div>
+    <div class="gterm"><dt>EBITDA</dt><dd>Earnings before interest, tax, depreciation, amortization. Standard profit proxy.</dd></div>
+    <div class="gterm"><dt>Fill Rate</dt><dd>% of times product is in stock when customer searches. 95–98%+ required.</dd></div>
+    <div class="gterm"><dt>GOV / GMV</dt><dd>Gross Order/Merchandise Value. Total ₹ sold pre-discount/commission.</dd></div>
+    <div class="gterm"><dt>Inwarding fee</dt><dd>Per-unit fee platform charges to receive your stock at the dark store.</dd></div>
+    <div class="gterm"><dt>JTBD</dt><dd>Jobs To Be Done. Framework: customer "hires" your product to do a specific job.</dd></div>
+    <div class="gterm"><dt>LTA</dt><dd>Lead Time Adherence. Component of Instamart's Vendor Score.</dd></div>
+    <div class="gterm"><dt>LTV</dt><dd>Customer Lifetime Value. Total revenue from one customer over relationship.</dd></div>
+    <div class="gterm"><dt>MFC</dt><dd>Micro-Fulfilment Centre. Same as dark store; Amazon's preferred term.</dd></div>
+    <div class="gterm"><dt>MMM</dt><dd>Marketing Mix Modeling. Statistical approach to attribute revenue across channels.</dd></div>
+    <div class="gterm"><dt>NMV</dt><dd>Net Merchandise Value (post-discount, pre-commission).</dd></div>
+    <div class="gterm"><dt>NPI</dt><dd>New Product Introduction. Process to onboard a new SKU.</dd></div>
+    <div class="gterm"><dt>OTIF</dt><dd>On-Time-In-Full. % of POs delivered on time and in full quantity.</dd></div>
+    <div class="gterm"><dt>PO</dt><dd>Purchase Order. Platform's order to brand for inventory replenishment.</dd></div>
+    <div class="gterm"><dt>POD / PODS</dt><dd>Partner-Operated Dark Store(s). Zepto's franchisee model.</dd></div>
+    <div class="gterm"><dt>RICE</dt><dd>Reach × Impact × Confidence ÷ Effort. Prioritisation framework.</dd></div>
+    <div class="gterm"><dt>ROAS</dt><dd>Return on Ad Spend. ₹ revenue per ₹ ad spent. 4×+ healthy for FMCG.</dd></div>
+    <div class="gterm"><dt>RTV</dt><dd>Return To Vendor. Unsold/expired stock returns; freight at brand cost typically.</dd></div>
+    <div class="gterm"><dt>Share of Shelf</dt><dd>% of category visible search-result positions your brand occupies.</dd></div>
+    <div class="gterm"><dt>Share of Voice</dt><dd>% of category-level brand mentions/impressions/searches your brand owns.</dd></div>
+    <div class="gterm"><dt>SKU</dt><dd>Stock Keeping Unit. One unique sellable variant.</dd></div>
+    <div class="gterm"><dt>SOR</dt><dd>Sale-Or-Return agreement. Brand bears risk of unsold stock.</dd></div>
+    <div class="gterm"><dt>SPN</dt><dd>Service Provider Network. Amazon's certified third-party agencies.</dd></div>
+    <div class="gterm"><dt>Take Rate</dt><dd>Platform commission as % of GOV. Dairy: ~8–18% depending on price band.</dd></div>
+    <div class="gterm"><dt>Vendor Score</dt><dd>Instamart composite metric: LTA + Fill Rate + OTIF.</dd></div>
+  </dl>
+</section>
+
+
+<!-- ============= 21 RESOURCES ============= -->
+<section class="section" id="resources">
+  <div class="sec-num">§ 21 / 22</div>
+  <div class="kicker"><span class="dot"></span>Toolkit · Section 21</div>
+  <h2 class="section-title">Reading list, <em>curated.</em></h2>
+  <p class="lede">The sources behind this manual, plus the ongoing reading you should be doing weekly to stay current. Bookmark, subscribe, set up Google Alerts.</p>
+
+  <h3>Daily / weekly reading (set up RSS or alerts)</h3>
+  <div class="res-list">
+    <a class="res" href="https://entrackr.com" target="_blank"><div class="type">Daily News</div><div class="ttl">Entrackr</div><div class="src">Most reliable Indian Q-commerce daily news</div></a>
+    <a class="res" href="https://inc42.com" target="_blank"><div class="type">Daily News</div><div class="ttl">Inc42</div><div class="src">Indian startup ecosystem, deep dives</div></a>
+    <a class="res" href="https://yourstory.com" target="_blank"><div class="type">Daily News</div><div class="ttl">YourStory</div><div class="src">Funding, expansion, leadership stories</div></a>
+    <a class="res" href="https://www.business-standard.com" target="_blank"><div class="type">Business Daily</div><div class="ttl">Business Standard</div><div class="src">Earnings calls, regulatory, competitive</div></a>
+    <a class="res" href="https://www.livemint.com" target="_blank"><div class="type">Business Daily</div><div class="ttl">LiveMint / Mint</div><div class="src">Same as above; broader macro</div></a>
+    <a class="res" href="https://www.storyboard18.com" target="_blank"><div class="type">Marketing</div><div class="ttl">Storyboard18</div><div class="src">Indian advertising and marketing</div></a>
+    <a class="res" href="https://techcrunch.com/india" target="_blank"><div class="type">Tech News</div><div class="ttl">TechCrunch India</div><div class="src">Funding, strategy, founder moves</div></a>
+    <a class="res" href="https://thearcweb.com" target="_blank"><div class="type">Original Research</div><div class="ttl">The Arc</div><div class="src">Best original investigative reporting on Indian companies</div></a>
+  </div>
+
+  <h3>Monthly research reports & dashboards (subscribe)</h3>
+  <div class="res-list">
+    <a class="res" href="https://redseer.com" target="_blank"><div class="type">Research</div><div class="ttl">Redseer Strategy Consultants</div><div class="src">Quarterly Q-commerce reports — gold standard</div></a>
+    <a class="res" href="https://reports.datumintell.in" target="_blank"><div class="type">Research</div><div class="ttl">Datum Intelligence</div><div class="src">Consumer surveys, AOV by city, category data</div></a>
+    <a class="res" href="https://www.mordorintelligence.com" target="_blank"><div class="type">Research</div><div class="ttl">Mordor Intelligence</div><div class="src">Market sizing, share, regional split</div></a>
+    <a class="res" href="https://www.kearney.com" target="_blank"><div class="type">Research</div><div class="ttl">Kearney</div><div class="src">Annual Indian Q-commerce industry deep dives</div></a>
+    <a class="res" href="https://www.bain.com" target="_blank"><div class="type">Research</div><div class="ttl">Bain & Company</div><div class="src">India consumption shifts, incremental demand analysis</div></a>
+    <a class="res" href="https://www.ibef.org" target="_blank"><div class="type">Research</div><div class="ttl">IBEF</div><div class="src">Indian sector reports, government-aligned data</div></a>
+  </div>
+
+  <h3>Earnings & investor materials (read every quarter)</h3>
+  <div class="res-list">
+    <a class="res" href="https://www.eternal.in" target="_blank"><div class="type">Investor</div><div class="ttl">Eternal Ltd Investor Relations</div><div class="src">Blinkit's quarterly shareholder letter — single best source on Q-comm strategy</div></a>
+    <a class="res" href="https://www.swiggy.com" target="_blank"><div class="type">Investor</div><div class="ttl">Swiggy Limited Investor Relations</div><div class="src">Instamart strategy, profitability path</div></a>
+    <a class="res" href="#"><div class="type">Investor (forthcoming)</div><div class="ttl">Zepto IPO Filings</div><div class="src">When DRHP/RHP drops in 2026 — read every page</div></a>
+  </div>
+
+  <h3>Operational guides (read once, refer to)</h3>
+  <div class="res-list">
+    <a class="res" href="https://globalwebsters.com" target="_blank"><div class="type">Practitioner Blog</div><div class="ttl">Global Websters Q-Commerce</div><div class="src">Best practical Blinkit/Zepto/Instamart playbooks</div></a>
+    <a class="res" href="https://feeds.letspickquick.com" target="_blank"><div class="type">Practitioner Blog</div><div class="ttl">PickQuick Feeds</div><div class="src">Operational deep-dives on dark store mechanics</div></a>
+    <a class="res" href="https://harshitmaggo.com" target="_blank"><div class="type">Ad Strategy</div><div class="ttl">Harshit Maggo</div><div class="src">Blinkit/Zepto ad strategy guides for FMCG/D2C</div></a>
+    <a class="res" href="https://wareiq.com" target="_blank"><div class="type">Operational</div><div class="ttl">WareIQ Resources</div><div class="src">Q-comm fulfilment compliance and how-tos</div></a>
+    <a class="res" href="https://unicommerce.com" target="_blank"><div class="type">Operational</div><div class="ttl">Unicommerce Blog</div><div class="src">Multi-platform listing, vendor onboarding guides</div></a>
+    <a class="res" href="https://www.42signals.com" target="_blank"><div class="type">Competitive Intel</div><div class="ttl">42Signals</div><div class="src">Competitor SKU tracking, share-of-shelf scrapes</div></a>
+  </div>
+
+  <h3>Foundational long reads & frameworks</h3>
+  <div class="res-list">
+    <a class="res" href="https://thegrowthloop.beehiiv.com/p/how-blinkit-grows" target="_blank"><div class="type">Long Read</div><div class="ttl">"How Blinkit Grows" — The Growth Loop</div><div class="src">Best single article on Blinkit's expansion strategy</div></a>
+    <a class="res" href="https://research.contrary.com/company/zepto" target="_blank"><div class="type">Company Report</div><div class="ttl">Zepto Business Breakdown — Contrary Research</div><div class="src">Definitive long-form on Zepto</div></a>
+    <a class="res" href="https://en.wikipedia.org/wiki/Country_Delight" target="_blank"><div class="type">Reference</div><div class="ttl">Country Delight — Wikipedia</div><div class="src">Stable factual reference on CD itself</div></a>
+    <a class="res" href="https://www.brineweb.com/blog/blinkit-business-model-revenue-model-explained-2026" target="_blank"><div class="type">Long Read</div><div class="ttl">"Blinkit Business Model Explained 2026" — Brineweb</div><div class="src">Most up-to-date single source on Blinkit model</div></a>
+  </div>
+
+  <h3>Books worth reading (in this order)</h3>
+  <ul>
+    <li><strong>"Hooked" — Nir Eyal</strong> — habit-forming product design (CD's subscription = textbook hook model)</li>
+    <li><strong>"The Mom Test" — Rob Fitzpatrick</strong> — how to actually learn from customer conversations</li>
+    <li><strong>"Lean Analytics" — Croll & Yoskovitz</strong> — picking the right metric for the right stage</li>
+    <li><strong>"How Brands Grow" — Byron Sharp</strong> — what actually drives FMCG growth (mental + physical availability)</li>
+    <li><strong>"Trustworthy Online Controlled Experiments" — Kohavi et al.</strong> — A/B testing done right</li>
+    <li><strong>"Competing Against Luck" — Clayton Christensen</strong> — Jobs To Be Done in depth</li>
+  </ul>
+
+  <h3>Communities & people to follow</h3>
+  <ul>
+    <li><strong>X (Twitter):</strong> Albinder Dhindsa (Blinkit/Eternal), Aadit Palicha (Zepto), Sriharsha Majety (Swiggy), Satish Meena (Datum), Karan Taurani (Elara)</li>
+    <li><strong>LinkedIn:</strong> Follow brand managers at Amul, Mother Dairy, Akshayakalpa for competitive intel; follow Blinkit/Zepto category managers</li>
+    <li><strong>Slack/Discord:</strong> The "Indian D2C Founders" and "FMCG Marketers India" communities</li>
+    <li><strong>Newsletters:</strong> Inc42's Quick Commerce Weekly, Entrackr Daily Brief, FactorDaily, Morning Context</li>
+  </ul>
+</section>
+
+
+<!-- ============= 22 QUIZ ============= -->
+<section class="section" id="quiz">
+  <div class="sec-num">§ 22 / 22</div>
+  <div class="kicker"><span class="dot"></span>Toolkit · Section 22</div>
+  <h2 class="section-title">Self-assessment <em>quiz.</em></h2>
+  <p class="lede">Twelve questions. Take it after your first read; take it again after 30 days. Click an answer to reveal the explanation.</p>
+
+  <div class="quiz">
+
+    <div class="q">
+      <div class="stem">1. Country Delight's biggest strategic challenge in entering Q-commerce is:</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">It doesn't have enough cold-chain infrastructure</button>
+        <button class="opt" onclick="ans(this,true)">Its brand is built on habit + subscription; Q-commerce rewards impulse</button>
+        <button class="opt" onclick="ans(this,false)">It can't compete with Amul on price</button>
+        <button class="opt" onclick="ans(this,false)">Q-commerce platforms don't accept dairy</button>
+      </div>
+      <div class="explain">Correct: CD's brand DNA is habit-forming subscription with high LTV per customer. Q-commerce is impulse-driven, low LTV per touch. Holding both without diluting either is the central operating tension.</div>
+    </div>
+
+    <div class="q">
+      <div class="stem">2. Approximately what is Blinkit's market share in Indian Q-commerce in early 2026?</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">~25%</button>
+        <button class="opt" onclick="ans(this,false)">~35%</button>
+        <button class="opt" onclick="ans(this,true)">~46–50%</button>
+        <button class="opt" onclick="ans(this,false)">~70%</button>
+      </div>
+      <div class="explain">Blinkit holds approximately 46–50% market share, making it the clear category leader. Zepto follows at ~21–29%, Instamart at ~23–27%, and the rest split among Flipkart Minutes, Amazon Now, JioMart, and BB Now.</div>
+    </div>
+
+    <div class="q">
+      <div class="stem">3. Which Q-commerce platform offers a "Swap and Save" ad format?</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">Blinkit</button>
+        <button class="opt" onclick="ans(this,true)">Zepto</button>
+        <button class="opt" onclick="ans(this,false)">Swiggy Instamart</button>
+        <button class="opt" onclick="ans(this,false)">Amazon Now</button>
+      </div>
+      <div class="explain">Zepto's Swap and Save shows your product as a one-tap swap when a customer adds a competitor's product to cart. Highest purchase-intent ad format on any Indian Q-commerce platform.</div>
+    </div>
+
+    <div class="q">
+      <div class="stem">4. The single most important operational metric for a brand on Q-commerce is:</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">Daily Active Users</button>
+        <button class="opt" onclick="ans(this,true)">Fill Rate</button>
+        <button class="opt" onclick="ans(this,false)">Net Promoter Score</button>
+        <button class="opt" onclick="ans(this,false)">Brand Recall</button>
+      </div>
+      <div class="explain">Fill rate. Below 95–98%, the platform algorithm demotes you. Below 90%, you face delisting in that catchment. Everything else — ads, brand, pricing — is wasted if your product isn't physically in stock.</div>
+    </div>
+
+    <div class="q">
+      <div class="stem">5. Which platform is most aggressively pushing into tier 2/3 cities in 2026?</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">Blinkit (focused on top 10 metros)</button>
+        <button class="opt" onclick="ans(this,false)">Zepto (focused on metros)</button>
+        <button class="opt" onclick="ans(this,true)">Flipkart Minutes (Walmart DNA, TAM expansion)</button>
+        <button class="opt" onclick="ans(this,false)">Amazon Now (only 3 cities so far)</button>
+      </div>
+      <div class="explain">Flipkart Minutes is in 200+ cities including dozens like Rohtak, Muzaffarpur, Arrah, Asansol. ~25–30% of its orders already come from small towns. Walmart's DNA is to expand the total addressable market.</div>
+    </div>
+
+    <div class="q">
+      <div class="stem">6. The Blinkit listing fee of ~₹25,000 per SKU per state is best understood as:</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">A logistics cost</button>
+        <button class="opt" onclick="ans(this,false)">Shelf rental</button>
+        <button class="opt" onclick="ans(this,true)">A media buy (often refunded as ad credits)</button>
+        <button class="opt" onclick="ans(this,false)">A penalty for new brands</button>
+      </div>
+      <div class="explain">Blinkit's listing fee is effectively a media buy — it's typically returned as ad credits with 6–12 month expiry. Treat it in your budget as advertising spend, not as fixed onboarding cost.</div>
+    </div>
+
+    <div class="q">
+      <div class="stem">7. Mumbai's average Q-commerce order value (AOV) compared to Delhi NCR is approximately:</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">Lower</button>
+        <button class="opt" onclick="ans(this,false)">Same</button>
+        <button class="opt" onclick="ans(this,true)">Higher (~₹541 vs ~₹494)</button>
+        <button class="opt" onclick="ans(this,false)">Twice as high</button>
+      </div>
+      <div class="explain">Per Datum Intelligence's 2024 study, Mumbai AOV ~₹541 vs Delhi NCR ~₹494 — driven by higher cost of living and deeper category penetration. Western cities (Mumbai, Ahmedabad) average ~₹535 vs North ~₹494.</div>
+    </div>
+
+    <div class="q">
+      <div class="stem">8. Q-commerce penetration in India currently reaches roughly what % of the population?</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">~5%</button>
+        <button class="opt" onclick="ans(this,true)">~17%</button>
+        <button class="opt" onclick="ans(this,false)">~40%</button>
+        <button class="opt" onclick="ans(this,false)">~70%</button>
+      </div>
+      <div class="explain">As of April 2026, Q-commerce serves roughly 230 million people across ~2,600 pin codes — about 17% of India's population. The 83% white space is what Flipkart, Amazon, and Instamart's tier-2 push is chasing.</div>
+    </div>
+
+    <div class="q">
+      <div class="stem">9. Blinkit's parent company is now called:</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">Zomato</button>
+        <button class="opt" onclick="ans(this,true)">Eternal Ltd</button>
+        <button class="opt" onclick="ans(this,false)">Grofers Ltd</button>
+        <button class="opt" onclick="ans(this,false)">Walmart India</div>
+      </div>
+      <div class="explain">Zomato rebranded to Eternal Ltd, and as of February 2026, Albinder Dhindsa (Blinkit's co-founder) was elevated to Group CEO of Eternal. Blinkit now effectively steers parent group strategy.</div>
+    </div>
+
+    <div class="q">
+      <div class="stem">10. The healthy ROAS target for a mature SKU on Q-commerce ads is approximately:</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">1.5–2×</button>
+        <button class="opt" onclick="ans(this,false)">2–3×</button>
+        <button class="opt" onclick="ans(this,true)">4–6×</button>
+        <button class="opt" onclick="ans(this,false)">10–15×</button>
+      </div>
+      <div class="explain">Mature SKU healthy ROAS is 4–6×. If you're below 4× on a mature SKU, your ads are propping up bad organic rank — diagnose the underlying product/listing/availability issue rather than spending more.</div>
+    </div>
+
+    <div class="q">
+      <div class="stem">11. Country Delight's core differentiation versus Amul on Q-commerce is best summarised as:</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">Lower price</button>
+        <button class="opt" onclick="ans(this,false)">Wider distribution</button>
+        <button class="opt" onclick="ans(this,true)">Traceable purity at premium price</button>
+        <button class="opt" onclick="ans(this,false)">Fancier packaging</button>
+      </div>
+      <div class="explain">CD's wedge is purity + traceability — the DRDO-tested origin story, the "Just Milk, Nothing Else" positioning, the visible thick malai. CD prices 12–15% above Amul. The brand commands the premium because of the trust narrative.</div>
+    </div>
+
+    <div class="q">
+      <div class="stem">12. Your best single source for current Blinkit strategy is:</div>
+      <div class="opts">
+        <button class="opt" onclick="ans(this,false)">Blinkit's Instagram</button>
+        <button class="opt" onclick="ans(this,true)">Eternal Ltd's quarterly shareholder letter</button>
+        <button class="opt" onclick="ans(this,false)">Wikipedia</button>
+        <button class="opt" onclick="ans(this,false)">Customer reviews on the App Store</button>
+      </div>
+      <div class="explain">The Eternal (formerly Zomato) shareholder letter is published every quarter and contains the most reliable, first-hand articulation of Blinkit's expansion plans, store counts, profitability levers, and competitive view. Read every issue.</div>
+    </div>
+
+  </div>
+
+  <p style="margin-top:30px;font-size:13px;color:var(--soft);font-style:italic">
+    Want to extend this manual? Cross-reference with §10 (Listing) for tactical follow-up, §17 (Geography) for the next-quarter planning lens, and §19 (Playbook) for what to actually do tomorrow morning.
+  </p>
+</section>
+
+
+</main>
+</div>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h5>The Field Manual</h5>
+      <p>An internal-use working document for whoever holds marketing & growth on Country Delight's quick commerce business. Not authored by Country Delight; not affiliated with any platform; built from public reporting and sectoral analysis.</p>
+      <p style="margin-top:14px"><strong>Edition:</strong> v1.0 — April 2026<br><strong>Sources:</strong> Eternal/Swiggy investor letters, Bernstein, UBS, Jefferies, Redseer, Datum Intelligence, Mordor, Inc42, Entrackr, Business Standard, TechCrunch, Wikipedia, company reports.</p>
+    </div>
+    <div>
+      <h5>Use this manual to</h5>
+      <ul>
+        <li>Onboard a new team member in week 1</li>
+        <li>Prep for a platform CM meeting</li>
+        <li>Frame your QBR narrative</li>
+        <li>Pressure-test your geography plan</li>
+        <li>Calibrate ad spend across platforms</li>
+      </ul>
+    </div>
+    <div>
+      <h5>What this is not</h5>
+      <ul>
+        <li>A substitute for hands-on data</li>
+        <li>An endorsement of any platform</li>
+        <li>Country Delight company strategy</li>
+        <li>Static — update quarterly as market shifts</li>
+      </ul>
+    </div>
+  </div>
+  <div class="colophon">CD/QC FIELD MANUAL · TYPESET IN FRAUNCES & INTER TIGHT · BUILT AS A SINGLE-FILE INTERACTIVE LEARNING ARTIFACT · APRIL 2026</div>
+</footer>
+
+<script>
+// ---- Active nav highlight on scroll ----
+const sections = document.querySelectorAll('section.section, section.hero');
+const navLinks = document.querySelectorAll('aside.nav a');
+const obs = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const id = e.target.id;
+      navLinks.forEach(a=>{
+        a.classList.toggle('active', a.getAttribute('href')==='#'+id);
+      });
+    }
+  });
+},{rootMargin:'-30% 0px -55% 0px'});
+sections.forEach(s=>obs.observe(s));
+
+// ---- Quiz answer handler ----
+function ans(btn, correct){
+  const opts = btn.parentElement.querySelectorAll('.opt');
+  opts.forEach(o=>o.disabled=true);
+  if(correct){
+    btn.classList.add('correct');
+  } else {
+    btn.classList.add('wrong');
+    // also reveal correct one
+    opts.forEach(o=>{
+      // we infer correct from the explain box: simplest heuristic — find a button whose onclick contains "true"
+      if(o.getAttribute('onclick') && o.getAttribute('onclick').includes('true')){
+        o.classList.add('correct');
+      }
+    });
+  }
+  const explain = btn.parentElement.parentElement.querySelector('.explain');
+  if(explain) explain.classList.add('show');
+}
+
+// ---- Close mobile menu on nav click ----
+navLinks.forEach(a=>{
+  a.addEventListener('click', ()=>{
+    document.querySelector('aside.nav').classList.remove('open');
+  });
+});
+
+// ---- Animate bar fills on scroll into view ----
+const bars = document.querySelectorAll('.bar-fill');
+bars.forEach(b=>{
+  const w = b.style.width;
+  b.style.width = '0%';
+  setTimeout(()=>b.style.width=w, 200);
+});
+const barObs = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const fills = e.target.querySelectorAll('.bar-fill');
+      fills.forEach(f=>{
+        // re-trigger by toggling style
+        const w = f.dataset.width || f.style.width;
+        f.dataset.width = w;
+      });
+    }
+  });
+},{threshold:0.3});
+document.querySelectorAll('.bar-chart').forEach(c=>barObs.observe(c));
+</script>
+
+</body>
+</html>
